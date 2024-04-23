@@ -12,11 +12,14 @@ function AboutCard() {
             from <b className="purple"> Hyderabad, India.</b>
             <br /> I am currently working as a <b className="purple">UI Team Lead</b> in a product-based company located in Hyderabad.<br />
             <br />
-            Responsibilities in Current Role as UI Team Lead :
+            Responsibilities in Current Role as Senior Software Engineer and  UI Team Lead :
             <br />
+            <b className="purple">As a Senior Software Engineer:</b><br />
+            &nbsp;&nbsp;&nbsp;- I am responsible for developing frontend flows using Angular, React JS and Typescript for both the admin and e-commerce applications of "Du telecom” Dubai client<br />
+            
             <b className="purple">Managing Offshore Team:</b><br />
             &nbsp;&nbsp;&nbsp;- Oversight and management of the offshore development team.<br />
-
+            
             <b className="purple">Task Distribution:</b><br />
             &nbsp;&nbsp;- Creation and distribution of development and defect - related tasks among the team based on development stories / releases.<br />
 
