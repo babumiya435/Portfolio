@@ -15,7 +15,7 @@ function AboutCard() {
             Responsibilities in Current Role as Senior Software Engineer and  UI Team Lead :
             <br />
             <b className="purple">Functional UI Development and defect fixing:</b><br />
-            &nbsp;&nbsp;&nbsp;- As a Senior Software Engineer, I am responsible for developing frontend Functional UI flows using Angular, React JS and Typescript for both the admin and e-commerce applications of "Du telecom” Dubai client<br />
+            &nbsp;&nbsp;&nbsp;- As a Senior Software Engineer, I am responsible for developing frontend Functional UI flows using Angular, React JS and Typescript for both the admin and e-commerce applications of "Du telecom” Dubai client and Fixing defects that arise in the development process.<br />
 
             <b className="purple">Managing Offshore Team:</b><br />
             &nbsp;&nbsp;&nbsp;- Oversight and management of the offshore development team.<br />
