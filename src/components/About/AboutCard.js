@@ -33,7 +33,7 @@ function AboutCard() {
             &nbsp;&nbsp;&nbsp;- Active participation in development story discussions.<br />
 
             <b className="purple">Issue Resolution:</b><br />
-            &nbsp;&nbsp;&nbsp;- Resolution of development blocker issues by coordinating with different modules/components of the project.
+            &nbsp;&nbsp;&nbsp;- Resolution of development blocker issues by coordinating with different modules/component teams of the project.
             <br />
             <br />
             Some Product Ideas in My Bucket Currently:<br />
