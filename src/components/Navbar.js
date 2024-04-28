@@ -77,7 +77,8 @@ import { BsBalloonHeartFill } from "react-icons/bs"; */}
           <BsBalloonHeartFill className="heart" fill="red"/>
         </Navbar.Brand> */}
         <Navbar.Brand className="d-flex">
-          <ToolTip toolTipText="Hello, I hope you find me likable!">
+          <ToolTip toolTipText="Hello, I hope you find me likable 🙋‍♂️">
+          {/* <ToolTip toolTipText="Hello, Your approval means a lot to me!"> */}
             {/* <button>Hover Me</button> */}
             <img src={myHeart} className="heart" alt="heart" />
           </ToolTip>
