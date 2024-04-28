@@ -1153,3 +1153,8 @@ button:focus {
 .mt-20 {
   margin-top: 20px;
 }
+
+.heart {
+  width: 120px;
+  height: auto;
+}

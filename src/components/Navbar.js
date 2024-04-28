@@ -15,12 +15,17 @@ import {
 } from "react-icons/ai";
 import { CgFileDocument } from "react-icons/cg";
 import myImg from "../Assets/svg/avatar.svg";
+import myHeart from "../Assets/svg/we-heart-it.svg";
 import { useLocation } from 'react-router-dom';
 import { IoDocumentAttachOutline } from "react-icons/io5";
 import { SiFuturelearn } from "react-icons/si";
 import { FaLaptopCode } from "react-icons/fa";
 import { GrDocumentDownload } from "react-icons/gr";
 import LikeCounter from "./likeCounter";
+import { PiHandHeartFill } from "react-icons/pi";
+import { TbHeartFilled } from "react-icons/tb";
+import { BsEnvelopePaperHeart } from "react-icons/bs";
+import { BsBalloonHeartFill } from "react-icons/bs";
 
 function NavBar() {
   const location = useLocation();
@@ -63,8 +68,18 @@ function NavBar() {
       className={navColour ? "sticky" : "navbar"}
     >
       <Container className="mt-20">
+        {/* import { PiHandHeartFill } from "react-icons/pi";
+import { TbHeartFilled } from "react-icons/tb";
+import { BsEnvelopePaperHeart } from "react-icons/bs";
+import { BsBalloonHeartFill } from "react-icons/bs"; */}
+        {/* <Navbar.Brand href="/" className="d-flex">
+          <BsBalloonHeartFill className="heart" fill="red"/>
+        </Navbar.Brand> */}
         <Navbar.Brand href="/" className="d-flex">
-          <img src={myImg} className="img-fluid logo" alt="avatar" />
+          <img src={myHeart} className="heart" alt="heart" />
+        </Navbar.Brand>
+        <Navbar.Brand href="/" className="d-flex">
+          <img src={myImg} className=" heart" alt="avatar" />
         </Navbar.Brand>
         {/* <Navbar.Brand>
           <LikeCounter />
@@ -151,7 +166,7 @@ function NavBar() {
                 className="fork-btn-inner"
               >
                 <CgGitFork style={{ fontSize: "1.2em" }} />{" "}
-                <AiFillStar style={{ fontSize: "1.1em", fill: 'gold'  }} />
+                <AiFillStar style={{ fontSize: "1.1em", fill: 'gold' }} />
               </Button>
             </Nav.Item>
             <Nav.Item className="fork-btn">
