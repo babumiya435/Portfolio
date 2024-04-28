@@ -18,6 +18,7 @@ import "./App.css";
 import "bootstrap/dist/css/bootstrap.min.css";
 import TechLearning from "./components/Tech-Learning/TechLearning";
 import ContentDetails from "./components/Content-Details/ContentDetails";
+import ConsolePanel from "./components/Console/ConsolePanel";
 
 function App() {
   const [load, upadateLoad] = useState(true);
@@ -38,6 +39,7 @@ function App() {
         <ScrollToTop />
         <Routes>
           <Route path="/home" element={<Home />} />
+          <Route path="/console" element={<ConsolePanel />} />
           <Route path="/projects" element={<Projects />} />
           <Route path="/about" element={<About />} />
           <Route path="/resume" element={<Resume />} />
