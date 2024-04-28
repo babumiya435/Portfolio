@@ -84,7 +84,7 @@ import { BsBalloonHeartFill } from "react-icons/bs"; */}
           </ToolTip>
           {/* <img src={myHeart} className="heart" alt="heart" /> */}
         </Navbar.Brand>
-        <Navbar.Brand href="/" className="d-flex">
+        <Navbar.Brand href="/resume" className="d-flex">
           <img src={myImg} className="avatar" alt="avatar" />
         </Navbar.Brand>
         {/* <Navbar.Brand>
