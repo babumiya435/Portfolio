@@ -1158,3 +1158,8 @@ button:focus {
   width: 120px;
   height: auto;
 }
+
+.avatar {
+  width: 50px;
+  height: auto;
+}

@@ -79,7 +79,7 @@ import { BsBalloonHeartFill } from "react-icons/bs"; */}
           <img src={myHeart} className="heart" alt="heart" />
         </Navbar.Brand>
         <Navbar.Brand href="/" className="d-flex">
-          <img src={myImg} className=" heart" alt="avatar" />
+          <img src={myImg} className="avatar" alt="avatar" />
         </Navbar.Brand>
         {/* <Navbar.Brand>
           <LikeCounter />
