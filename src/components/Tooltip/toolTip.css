@@ -1,0 +1,23 @@
+.tooltip-container {
+    position: relative;
+}
+
+.tooltip {
+    position: absolute !important;
+    top: 100%;
+    left: 30%;
+    transform: translateX(-50%);
+    background-color: #333;
+    color: #fff;
+    padding: 5px 10px;
+    border-radius: 4px;
+    font-size: 14px;
+    white-space: nowrap;
+    opacity: 1 !important;
+    width: max-content;
+}
+
+.tooltip-trigger {
+    display: inline-block;
+    cursor: pointer;
+}

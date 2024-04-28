@@ -26,6 +26,7 @@ import { PiHandHeartFill } from "react-icons/pi";
 import { TbHeartFilled } from "react-icons/tb";
 import { BsEnvelopePaperHeart } from "react-icons/bs";
 import { BsBalloonHeartFill } from "react-icons/bs";
+import ToolTip from "./Tooltip/Tooltip";
 
 function NavBar() {
   const location = useLocation();
@@ -75,8 +76,11 @@ import { BsBalloonHeartFill } from "react-icons/bs"; */}
         {/* <Navbar.Brand href="/" className="d-flex">
           <BsBalloonHeartFill className="heart" fill="red"/>
         </Navbar.Brand> */}
-        <Navbar.Brand href="/" className="d-flex">
-          <img src={myHeart} className="heart" alt="heart" />
+        <Navbar.Brand className="d-flex">
+          <ToolTip toolTipText="Hello, I'm a tooltip!">
+            <button>Hover Me</button>
+          </ToolTip>
+          {/* <img src={myHeart} className="heart" alt="heart" /> */}
         </Navbar.Brand>
         <Navbar.Brand href="/" className="d-flex">
           <img src={myImg} className="avatar" alt="avatar" />
