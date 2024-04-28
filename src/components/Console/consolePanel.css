@@ -1,0 +1,11 @@
+.main-console {
+    display: flex;
+    flex-direction: row;
+    gap: 8px;
+}
+
+.child-console {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
