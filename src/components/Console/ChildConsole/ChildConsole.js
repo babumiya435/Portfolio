@@ -2,16 +2,22 @@ import React from "react";
 import './childConsole.css';
 import { Container } from "react-bootstrap";
 import Card from "react-bootstrap/Card";
+import CardHeader from "react-bootstrap/esm/CardHeader";
 
-// const ChildConsole = (text) => {
-function ChildConsole(text) {
+const ChildConsole = (props) => {
     return (
         <section>
-            <Container fluid className="resume-section" id="childConsole">
+            <Container id="childConsole">
+                <CardHeader id="props.text">
+                    {props.text}
+                </CardHeader>
                 <Card className="quote-card-view">
                     <Card.Body>
                         <blockquote className="blockquote mb-0">
-                            <p>Test</p>
+                            <div id="props.code">
+                                {props.code}
+                            {/* <iframe className="iFrame" src="https://stackblitz.com/edit/angular?embed=1"></iframe> */}
+                            </div>
                         </blockquote>
                     </Card.Body>
                 </Card>
