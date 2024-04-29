@@ -3,6 +3,7 @@ import ChildConsole from "./ChildConsole/ChildConsole";
 import { Container } from "react-bootstrap";
 import './consolePanel.css';
 import Button from "react-bootstrap/Button";
+import {LANGUAGES, LanguagesMap} from "../../Constants/console-constants";
 
 const ConsolePanel = () => {
     const [isLanguage, setIsLanguage] = useState('language');
@@ -34,13 +35,13 @@ const ConsolePanel = () => {
             <Container>
                 <div className="main-console">
                     <div className="child-console">
-                        <ChildConsole text="Child 1" code="Code1" />
-                         <ChildConsole text="Child 2" code="Code2" />
+                        <ChildConsole text={LANGUAGES.JAVASCRIPT} code={LanguagesMap.get(LANGUAGES.JAVASCRIPT)} />
+                        {/* <ChildConsole text="Child 3" code="Code3" /> */}
                     </div>
-                    <div className="child-console">
+                    {/* <div className="child-console">
                         <ChildConsole text="Child 3" code="Code3" />
                         <ChildConsole text="Child 4" code="Code4" />
-                    </div>
+                    </div> */}
                 </div>
             </Container>
         </section>

@@ -86,4 +86,4 @@ const FullstackFrameworksMap = new Map([
 ]);
 
 
-export default LANGUAGES;
+export {LANGUAGES, LanguagesMap, UI_FRAMEWORKS, UIFrameworksMap, BE_FRAMEWORKS, BEFrameworksMap, FULLSTACK_FRAMEWORKS, FullstackFrameworksMap};
