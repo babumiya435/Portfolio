@@ -1,45 +1,59 @@
 const LANGUAGES = Object.freeze({
-    C: "C",
     JAVASCRIPT: "JAVASCRIPT",
     TYPESCRIPT: "TYPESCRIPT",
-    JAVA: "JAVA",
     PYTHON: "PYTHON",
-    CSHARP: "CSHARP",
 });
 
 const LANGUAGES_IFRAMES = Object.freeze({
-    C: "C",
-    JAVASCRIPT: "JAVASCRIPT",
-    TYPESCRIPT: "TYPESCRIPT",
-    JAVA: "JAVA",
-    PYTHON: "PYTHON",
-    CSHARP: "CSHARP",
+    JAVASCRIPT: "https://stackblitz.com/edit/vitejs-vite-j3ssyr?embed=1&file=index.html",
+    TYPESCRIPT: "https://stackblitz.com/edit/vitejs-vite-6nczlt?embed=1&file=index.html",
+    PYTHON: "https://stackblitz.com/edit/secret-python-kjdhzt?embed=1&file=main.py",
 });
 
 const UI_FRAMEWORKS = Object.freeze({
     NATIVEJS: "NATIVEJS",
     ANGULAR: "ANGULAR",
-    REACTJS: "REACTJS",
-    NEXTJS: "NEXTJS",
-    SVELTE: "SVELTE",
+    REACTJS_WITH_JS: "REACTJS_WITH_JS",
+    REACTJS_WITH_TS: "REACTJS_WITH_TS",
+    VUE_WITH_JS: "VUE_WITH_JS",
+    VUE_WITH_TS: "VUE_WITH_TS",
+    SVELTE_WITH_JS: "SVELTE_WITH_JS",
+    SVELTE_WITH_TS: "SVELTE_WITH_TS",
 });
 
 const UI_FRAMEWORKS_IFRAMES = Object.freeze({
-    NATIVEJS: "NATIVEJS",
-    ANGULAR: "ANGULAR",
-    REACTJS: "REACTJS",
-    NEXTJS: "NEXTJS",
-    SVELTE: "SVELTE",
+    NATIVEJS: "https://stackblitz.com/edit/stackblitz-starters-qqgpit?embed=1&file=index.html",
+    ANGULAR: "https://stackblitz.com/edit/stackblitz-starters-mjuz78?embed=1&file=src%2Findex.html",
+    REACTJS_WITH_JS: "https://stackblitz.com/edit/vitejs-vite-cgq3tt?embed=1&file=index.html",
+    REACTJS_WITH_TS: "https://stackblitz.com/edit/vitejs-vite-v2gicm?embed=1&file=index.html",
+    VUE_WITH_JS: "https://stackblitz.com/edit/vitejs-vite-mx5tql?embed=1&file=index.html",
+    VUE_WITH_TS: "https://stackblitz.com/edit/vitejs-vite-wystdg?embed=1&file=index.html",
+    SVELTE_WITH_JS: "https://stackblitz.com/edit/vitejs-vite-txutla?embed=1&file=index.html",
+    SVELTE_WITH_TS: "https://stackblitz.com/edit/vitejs-vite-kufach?embed=1&file=index.html",
 });
 
 const BE_FRAMEWORKS = Object.freeze({
-    NODEJS: "NODEJS",
     EXPRESSJS: "EXPRESSJS",
+    GRAPHQL: "GRAPHQL",
+    GRAPHQL_SERVER: "GRAPHQL_SERVER",
+    NESTJS: "NESTJS",
 });
 
 const BE_FRAMEWORKS_IFRAMES = Object.freeze({
-    NODEJS: "NODEJS",
-    EXPRESSJS: "EXPRESSJS",
+    EXPRESSJS: "https://stackblitz.com/edit/stackblitz-starters-gmozkv?embed=1&file=README.md",
+    GRAPHQL: "https://stackblitz.com/edit/stackblitz-starters-cza5le?embed=1&file=index.js",
+    GRAPHQL_SERVER: "https://stackblitz.com/edit/stackblitz-starters-pjarm9?embed=1&file=package.json",
+    NESTJS: "https://stackblitz.com/edit/nestjs-typescript-starter-bppddx?embed=1&file=README.md",
+});
+
+const FULLSTACK_FRAMEWORKS = Object.freeze({
+    NEXTJS: "NODEJS",
+    SVELTEKIT: "EXPRESSJS",
+});
+
+const FULLSTACK_FRAMEWORKS_IFRAMES = Object.freeze({
+    NEXTJS: "https://stackblitz.com/edit/stackblitz-starters-p7pwr9?embed=1&file=README.md",
+    SVELTEKIT: "https://stackblitz.com/edit/sveltejs-kit-template-default-t4mdz3?embed=1&file=src%2Fapp.html",
 });
 
 export default LANGUAGES;
