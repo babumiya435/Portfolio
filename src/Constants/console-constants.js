@@ -5,7 +5,7 @@ const LANGUAGES = Object.freeze({
 });
 
 const LANGUAGES_IFRAMES = Object.freeze({
-    JAVASCRIPT: "https://stackblitz.com/edit/vitejs-vite-j3ssyr?embed=1&file=index.html",
+    JAVASCRIPT: "https://stackblitz.com/edit/stackblitz-starters-nmjzns?embed=1&file=index.js",
     TYPESCRIPT: "https://stackblitz.com/edit/vitejs-vite-6nczlt?embed=1&file=index.html",
     PYTHON: "https://stackblitz.com/edit/secret-python-kjdhzt?embed=1&file=main.py",
 });
