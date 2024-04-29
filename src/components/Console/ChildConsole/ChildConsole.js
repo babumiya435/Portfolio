@@ -7,8 +7,8 @@ import CardHeader from "react-bootstrap/esm/CardHeader";
 const ChildConsole = (props) => {
     return (
         <section>
-            <Container id="childConsole">
-                <CardHeader id="props.text">
+            <Container id={'childConsole' + props.text}>
+                <CardHeader className="quote-card-view blockquote" id="props.text">
                     {props.text}
                 </CardHeader>
                 <Card className="quote-card-view">

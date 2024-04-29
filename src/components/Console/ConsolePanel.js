@@ -5,10 +5,14 @@ import './consolePanel.css';
 import Button from "react-bootstrap/Button";
 
 const ConsolePanel = () => {
-    const [isLanguage, setIsLanguage] = useState(false);
+    const [isLanguage, setIsLanguage] = useState('language');
 
-    const navigate = (key) => {
-        setIsLanguage(key);
+    const navigateToLanguage = () => {
+        setIsLanguage('language');
+    }
+
+    const navigateToFramework = () => {
+        setIsLanguage('framework');
     }
 
     return (
@@ -16,12 +20,12 @@ const ConsolePanel = () => {
             <Container fluid className="resume-section">
                 <div className="console-buttons">
                     <div>
-                        <Button variant="primary" onClick={navigate}>
+                        <Button variant="primary" onClick={navigateToLanguage}>
                             Programming Languages
                         </Button>
                     </div>
                     <div>
-                        <Button variant="primary" onClick={navigate}>
+                        <Button variant="primary" onClick={navigateToFramework}>
                             JS Frameworks
                         </Button>
                     </div>
