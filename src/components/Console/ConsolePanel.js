@@ -27,7 +27,7 @@ const ConsolePanel = () => {
                     </div>
                 </div>
             </Container>
-            <Container fluid className="resume-section">
+            <Container>
                 <div className="main-console">
                     <div className="child-console">
                         <ChildConsole text="Child 1" code="Code1" />
