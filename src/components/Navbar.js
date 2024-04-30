@@ -33,6 +33,7 @@ function NavBar() {
   const path = location.pathname.slice(1) ? location.pathname.slice(1) : "home";
   const [expand, updateExpanded] = useState(false);
   const [navColour, updateNavbar] = useState(false);
+  const [isOpen, setIsOpen] = useState(false);
 
   const [selectedItem, setSelectedItem] = useState(path);
 
@@ -45,6 +46,18 @@ function NavBar() {
       // Any cleanup logic you want to perform when the component is unmounted
     };
   }, [path]);
+
+  const openPopup = () => {
+    setIsOpen(true);
+  }
+
+  const closePopup = () => {
+    setIsOpen(false);
+  }
+
+  const handleSubmit = () => {
+    console.log("Popup Submitted");
+  }
 
   function scrollHandler() {
     if (window.scrollY >= 20) {
@@ -78,12 +91,27 @@ import { BsBalloonHeartFill } from "react-icons/bs"; */}
         </Navbar.Brand> */}
         <Navbar.Brand className="d-flex">
           <ToolTip toolTipText="Hello, I hope you find me likable 🙋‍♂️">
-            <img src={myHeart} className="heart" alt="heart"/>
+            <img id="open-btn" src={myHeart} className="heart" alt="heart" onClick={openPopup} />
           </ToolTip>
         </Navbar.Brand>
+        {isOpen && (
+          <div className="popup-container" id="popup-container">
+            <div className="popup">
+              <span className="close-btn" onClick={closePopup}>&times;</span>
+              <h2>Let Me Thank You :)</h2>
+              <form id="popup-form" onSubmit={handleSubmit}>
+                <label htmlFor="fname">First Name:</label>
+                <input type="text" id="fname" name="fname" required />
+                <label htmlFor="lname">Last Name:</label>
+                <input type="text" id="lname" name="lname" required />
+                <button type="submit">Submit</button>
+              </form>
+            </div>
+          </div>
+        )}
         <Navbar.Brand href="/home" className="d-flex">
-        {/* <Navbar.Brand href="/console" className="d-flex"> */}
-          <img src={myImg} className="avatar" alt="avatar"/>
+          {/* <Navbar.Brand href="/console" className="d-flex"> */}
+          <img src={myImg} className="avatar" alt="avatar" />
         </Navbar.Brand>
         {/* <Navbar.Brand>
           <LikeCounter />
