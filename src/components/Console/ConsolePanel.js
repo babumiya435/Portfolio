@@ -3,7 +3,7 @@ import ChildConsole from "./ChildConsole/ChildConsole";
 import { Container } from "react-bootstrap";
 import './consolePanel.css';
 import Button from "react-bootstrap/Button";
-import {LANGUAGES, LanguagesMap, UI_FRAMEWORKS, UIFrameworksMap} from "../../Constants/console-constants";
+import { LANGUAGES, LanguagesMap, UI_FRAMEWORKS, UIFrameworksMap } from "../../Constants/console-constants";
 
 const ConsolePanel = () => {
     const [code, setCode] = useState('language');
