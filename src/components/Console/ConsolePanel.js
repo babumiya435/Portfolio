@@ -3,17 +3,17 @@ import ChildConsole from "./ChildConsole/ChildConsole";
 import { Container } from "react-bootstrap";
 import './consolePanel.css';
 import Button from "react-bootstrap/Button";
-import {LANGUAGES, LanguagesMap} from "../../Constants/console-constants";
+import {LANGUAGES, LanguagesMap, UI_FRAMEWORKS, UIFrameworksMap} from "../../Constants/console-constants";
 
 const ConsolePanel = () => {
-    const [isLanguage, setIsLanguage] = useState('language');
+    const [code, setCode] = useState('language');
 
     const navigateToLanguage = () => {
-        setIsLanguage('language');
+        setCode('language');
     }
 
     const navigateToFramework = () => {
-        setIsLanguage('framework');
+        setCode('framework');
     }
 
     return (
@@ -34,14 +34,13 @@ const ConsolePanel = () => {
             </Container>
             <Container>
                 <div className="main-console">
-                    <div className="child-console">
+                    {code === "language" ? (<div className="child-console">
                         <ChildConsole text={LANGUAGES.JAVASCRIPT} code={LanguagesMap.get(LANGUAGES.JAVASCRIPT)} />
                         {/* <ChildConsole text="Child 3" code="Code3" /> */}
-                    </div>
-                    {/* <div className="child-console">
-                        <ChildConsole text="Child 3" code="Code3" />
-                        <ChildConsole text="Child 4" code="Code4" />
-                    </div> */}
+                    </div>) : (<div className="child-console">
+                        <ChildConsole text={UI_FRAMEWORKS.NATIVEJS} code={UIFrameworksMap.get(UI_FRAMEWORKS.NATIVEJS)} />
+                        {/* <ChildConsole text="Child 3" code="Code3" /> */}
+                    </div>)}
                 </div>
             </Container>
         </section>
