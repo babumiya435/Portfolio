@@ -1163,3 +1163,46 @@ button:focus {
   width: 30px;
   height: auto;
 }
+
+/* ------------------------ Popup ---------------------- */
+.popup-container {
+  display: block;
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  z-index: 999;
+}
+
+.popup {
+  background-color: white;
+  padding: 20px;
+  border-radius: 5px;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.3);
+}
+
+.close-btn {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  cursor: pointer;
+}
+
+#popup-form {
+  display: flex;
+  flex-direction: column;
+}
+
+#popup-form label {
+  margin-bottom: 5px;
+}
+
+#popup-form input[type="text"],
+#popup-form input[type="email"],
+#popup-form button {
+  margin-bottom: 10px;
+}
+
+#open-btn {
+  margin-top: 20px;
+}
