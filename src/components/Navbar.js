@@ -34,8 +34,11 @@ function NavBar() {
   const [expand, updateExpanded] = useState(false);
   const [navColour, updateNavbar] = useState(false);
   const [isOpen, setIsOpen] = useState(false);
-
+  const [isThankOpen, setIsThankOpen] = useState(false);
   const [selectedItem, setSelectedItem] = useState(path);
+  const [formData, setFormData] = useState({
+    name: '',
+  });
 
   useEffect(() => {
     // Your method or logic to be executed when the path changes
@@ -55,8 +58,24 @@ function NavBar() {
     setIsOpen(false);
   }
 
-  const handleSubmit = () => {
-    console.log("Popup Submitted");
+  const isThankClose = () => {
+    setIsThankOpen(false);
+  }
+
+  const handleChange = (event) => {
+    const { name, value } = event.target;
+    setFormData({
+      ...formData,
+      [name]: value
+    });
+  };
+
+  const handleSubmit = (event) => {
+    event.preventDefault();
+    // Access form field values from formData state
+    console.log('Submitted values:', formData);
+    closePopup();
+    setIsThankOpen(true);
   }
 
   function scrollHandler() {
@@ -101,11 +120,25 @@ import { BsBalloonHeartFill } from "react-icons/bs"; */}
               <h2>Let Me Thank You :)</h2>
               <form id="popup-form" onSubmit={handleSubmit}>
                 <label htmlFor="fname">Please Enter Your Name:</label>
-                <input type="text" id="fname" name="fname" required />
+                <input
+                  type="text"
+                  id="name"
+                  name="name"
+                  value={formData.name}
+                  onChange={handleChange}
+                  required />
                 {/* <label htmlFor="lname">Last Name:</label>
                 <input type="text" id="lname" name="lname" required /> */}
                 <button type="submit">Submit</button>
               </form>
+            </div>
+          </div>
+        )}
+        {isThankOpen && (
+          <div className="popup-container" id="popup-container">
+            <div className="popup">
+              <span className="close-btn" onClick={isThankClose}>&times;</span>
+              <h2>Thank you so much <b>{formData.name}</b> for reviewing my work :)</h2>
             </div>
           </div>
         )}
