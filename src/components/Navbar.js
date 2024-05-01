@@ -100,10 +100,10 @@ import { BsBalloonHeartFill } from "react-icons/bs"; */}
               <span className="close-btn" onClick={closePopup}>&times;</span>
               <h2>Let Me Thank You :)</h2>
               <form id="popup-form" onSubmit={handleSubmit}>
-                <label htmlFor="fname">First Name:</label>
+                <label htmlFor="fname">Please Enter Your Name:</label>
                 <input type="text" id="fname" name="fname" required />
-                <label htmlFor="lname">Last Name:</label>
-                <input type="text" id="lname" name="lname" required />
+                {/* <label htmlFor="lname">Last Name:</label>
+                <input type="text" id="lname" name="lname" required /> */}
                 <button type="submit">Submit</button>
               </form>
             </div>
