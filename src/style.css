@@ -1206,3 +1206,20 @@ button:focus {
 #open-btn {
   margin-top: 0px;
 }
+
+.thank-you-popup {
+  padding: 40px;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(180deg, #7AD8EB 0%, #6FC5D6 100%);
+  box-shadow: 0px 8px 16px -3px rgba(122, 216, 235, 0.7);
+  border: none;
+  border-radius: 12px;
+  display: flex;
+  text-transform: capitalize;
+  color: floralwhite;
+}
+
+.golden {
+  color: gold;
+}

@@ -136,9 +136,9 @@ import { BsBalloonHeartFill } from "react-icons/bs"; */}
         )}
         {isThankOpen && (
           <div className="popup-container" id="popup-container">
-            <div className="popup">
+            <div className="thank-you-popup">
               <span className="close-btn" onClick={isThankClose}>&times;</span>
-              <h2>Thank you so much <b>{formData.name}</b> for reviewing my work :)</h2>
+              <h2>Thank you so much <b className="golden">{formData.name}</b> for reviewing my work :)</h2>
             </div>
           </div>
         )}
