@@ -1216,10 +1216,27 @@ button:focus {
   border: none;
   border-radius: 12px;
   display: flex;
+  flex-direction: column;
   text-transform: capitalize;
   color: floralwhite;
 }
 
 .golden {
   color: gold;
+}
+
+.light-green {
+  color: mediumspringgreen;
+}
+
+.popup-social-icons {
+  position: relative !important;
+  display: inline-block !important;
+  width: 40px !important;
+  height: 40px !important;
+  text-align: center !important;
+  font-size: 1.2em !important;
+  background: rgba(255, 255, 255, 0.972) !important;
+  border-radius: 50% !important;
+  transition: 0.5s !important;
 }
