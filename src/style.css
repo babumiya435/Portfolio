@@ -1175,10 +1175,17 @@ button:focus {
 }
 
 .popup {
-  background-color: white;
-  padding: 20px;
-  border-radius: 5px;
-  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.3);
+  padding: 40px;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(180deg, #56d0eb 0%, #f484d6 100%);
+  box-shadow: 0px 8px 16px -3px rgba(122, 216, 235, 0.7);
+  border: none;
+  border-radius: 12px;
+  display: flex;
+  flex-direction: column;
+  text-transform: capitalize;
+  color: floralwhite;
 }
 
 .close-btn {
@@ -1191,6 +1198,8 @@ button:focus {
 #popup-form {
   display: flex;
   flex-direction: column;
+  justify-content: center;
+  align-items: center;
 }
 
 #popup-form label {
@@ -1201,10 +1210,16 @@ button:focus {
 #popup-form input[type="email"],
 #popup-form button {
   margin-bottom: 10px;
+  align-items: center;
 }
 
 #open-btn {
   margin-top: 0px;
+}
+
+.submit-btn {
+  width: 80px;
+  height: 32px;
 }
 
 .thank-you-popup {
@@ -1221,12 +1236,23 @@ button:focus {
   color: floralwhite;
 }
 
+.thank-you-popup-button {
+  background: linear-gradient(180deg, #05abed 0%, #0ae0f4 100%);
+  box-shadow: 0px 8px 16px -3px rgba(122, 216, 235, 0.7);
+  border: none;
+  border-radius: 12px;
+  display: flex;
+  flex-direction: column;
+  text-transform: capitalize;
+  color: floralwhite;
+}
+
 .golden {
   color: gold;
 }
 
 .light-green {
-  color: mediumspringgreen;
+  color: aquamarine;
 }
 
 .popup-social-icons {

@@ -136,7 +136,7 @@ import { BsBalloonHeartFill } from "react-icons/bs"; */}
                   required />
                 {/* <label htmlFor="lname">Last Name:</label>
                 <input type="text" id="lname" name="lname" required /> */}
-                <button type="submit">Submit</button>
+                <button className="thank-you-popup-button submit-btn" type="submit">Submit</button>
               </form>
             </div>
           </div>
@@ -146,12 +146,12 @@ import { BsBalloonHeartFill } from "react-icons/bs"; */}
             <div className="thank-you-popup">
               <div>
                 <span className="close-btn" onClick={isThankClose}>&times;</span>
-                <h2>I'm truly grateful for your support, <b className="golden">{formData.name}</b>.</h2>
+                <h2>I'm truly grateful for your support, <b className="light-green">{formData.name}</b>.</h2>
               </div>
               <div className="home-about-social col-md-12">
                 {/* <h1>FIND ME ON</h1> */}
                 <p>
-                  Feel free to <span className="light-green">connect </span>with me
+                  Feel free to <b className="light-green">connect </b>with me
                 </p>
                 <ul className="home-about-social-links">
                   <li className="social-icons">
