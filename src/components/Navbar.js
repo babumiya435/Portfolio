@@ -124,7 +124,7 @@ import { BsBalloonHeartFill } from "react-icons/bs"; */}
           <div className="popup-container" id="popup-container">
             <div className="popup">
               <span className="close-btn" onClick={closePopup}>&times;</span>
-              <h2>Let Me Thank You :)</h2>
+              <h2>Let Me Thank You 👨‍💻</h2>
               <form id="popup-form" onSubmit={handleSubmit}>
                 <label htmlFor="fname">Please Enter Your Name:</label>
                 <input
@@ -146,7 +146,7 @@ import { BsBalloonHeartFill } from "react-icons/bs"; */}
             <div className="thank-you-popup">
               <div>
                 <span className="close-btn" onClick={isThankClose}>&times;</span>
-                <h2>I'm truly grateful for your support, <b className="light-green">{formData.name}</b>.</h2>
+                <h2>✨I'm truly grateful for your support, <b className="light-green">{formData.name}</b>.</h2>
               </div>
               <div className="home-about-social col-md-12">
                 {/* <h1>FIND ME ON</h1> */}
@@ -154,6 +154,16 @@ import { BsBalloonHeartFill } from "react-icons/bs"; */}
                   Feel free to <b className="light-green">connect </b>with me
                 </p>
                 <ul className="home-about-social-links">
+                <li className="social-icons">
+                    <a
+                      href="https://www.instagram.com/iam_sameer_md_"
+                      target="_blank"
+                      rel="noreferrer"
+                      className="icon-colour popup-social-icons"
+                    >
+                      <AiFillInstagram />
+                    </a>
+                  </li>
                   <li className="social-icons">
                     <a
                       href="https://www.linkedin.com/in/babu-miya-mohammad/"
@@ -172,16 +182,6 @@ import { BsBalloonHeartFill } from "react-icons/bs"; */}
                       className="icon-colour popup-social-icons"
                     >
                       <AiFillGithub />
-                    </a>
-                  </li>
-                  <li className="social-icons">
-                    <a
-                      href="https://www.instagram.com/iam_sameer_md_"
-                      target="_blank"
-                      rel="noreferrer"
-                      className="icon-colour popup-social-icons"
-                    >
-                      <AiFillInstagram />
                     </a>
                   </li>
                   <li className="social-icons">
