@@ -146,12 +146,16 @@ import { BsBalloonHeartFill } from "react-icons/bs"; */}
             <div className="thank-you-popup">
               <div>
                 <span className="close-btn" onClick={isThankClose}>&times;</span>
-                <h2>✨I'm truly grateful for your support, <b className="light-green">{formData.name}</b>.</h2>
+                <h2>✨I'm truly grateful for your support, <b className="font-effect-neon">{formData.name}</b>.</h2>
+                {/* <h2 className="font-effect-neon">{formData.name}</h2> */}
+                {/* <h2 className="font-effect-outline">{formData.name}</h2>
+                <h2 className="font-effect-emboss">{formData.name}</h2>
+                <h2 className="font-effect-shadow-multiple">{formData.name}</h2> */}
               </div>
               <div className="home-about-social col-md-12">
                 {/* <h1>FIND ME ON</h1> */}
                 <p>
-                  Feel free to <b className="light-green">connect </b>with me
+                  Feel free to <b className="yellow">connect </b>with me
                 </p>
                 <ul className="home-about-social-links">
                 <li className="social-icons">

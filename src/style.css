@@ -1169,14 +1169,14 @@ button:focus {
   display: block;
   position: fixed;
   top: 50%;
-  left: 50%;
+  left: 46%;
   transform: translate(-50%, -50%);
   z-index: 999;
 }
 
 .popup {
   padding: 40px;
-  width: 100%;
+  width: 300px;
   height: 100%;
   background: linear-gradient(180deg, #56d0eb 0%, #f484d6 100%);
   box-shadow: 0px 8px 16px -3px rgba(122, 216, 235, 0.7);
@@ -1224,7 +1224,7 @@ button:focus {
 
 .thank-you-popup {
   padding: 40px;
-  width: 100%;
+  width: 300px;
   height: 100%;
   background: linear-gradient(180deg, #eb7ad3 0%, #6FC5D6 100%);
   box-shadow: 0px 8px 16px -3px rgba(122, 216, 235, 0.7);
@@ -1251,8 +1251,13 @@ button:focus {
   color: gold;
 }
 
-.light-green {
-  color: aquamarine;
+.yellow {
+  color: yellow;
+  
+}
+.font-style-cursive {
+  font-family: "Sofia", sans-serif;
+  font-size: 30px;
 }
 
 .popup-social-icons {
