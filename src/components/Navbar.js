@@ -27,6 +27,13 @@ import { TbHeartFilled } from "react-icons/tb";
 import { BsEnvelopePaperHeart } from "react-icons/bs";
 import { BsBalloonHeartFill } from "react-icons/bs";
 import ToolTip from "./Tooltip/Tooltip";
+import {
+  AiFillGithub,
+  AiFillInstagram,
+} from "react-icons/ai";
+import { FaLinkedinIn } from "react-icons/fa";
+import { FaSquareThreads } from "react-icons/fa6";
+import { FaXTwitter } from "react-icons/fa6";
 
 function NavBar() {
   const location = useLocation();
@@ -137,8 +144,68 @@ import { BsBalloonHeartFill } from "react-icons/bs"; */}
         {isThankOpen && (
           <div className="popup-container" id="popup-container">
             <div className="thank-you-popup">
-              <span className="close-btn" onClick={isThankClose}>&times;</span>
-              <h2>Thank you so much <b className="golden">{formData.name}</b> for reviewing my work :)</h2>
+              <div>
+                <span className="close-btn" onClick={isThankClose}>&times;</span>
+                <h2>I'm truly grateful for your support, <b className="golden">{formData.name}</b>.</h2>
+              </div>
+              <div className="home-about-social col-md-12">
+                {/* <h1>FIND ME ON</h1> */}
+                <p>
+                  Feel free to <span className="light-green">connect </span>with me
+                </p>
+                <ul className="home-about-social-links">
+                  <li className="social-icons">
+                    <a
+                      href="https://www.linkedin.com/in/babu-miya-mohammad/"
+                      target="_blank"
+                      rel="noreferrer"
+                      className="icon-colour popup-social-icons"
+                    >
+                      <FaLinkedinIn />
+                    </a>
+                  </li>
+                  <li className="social-icons">
+                    <a
+                      href="https://github.com/babumiya435"
+                      target="_blank"
+                      rel="noreferrer"
+                      className="icon-colour popup-social-icons"
+                    >
+                      <AiFillGithub />
+                    </a>
+                  </li>
+                  <li className="social-icons">
+                    <a
+                      href="https://www.instagram.com/iam_sameer_md_"
+                      target="_blank"
+                      rel="noreferrer"
+                      className="icon-colour popup-social-icons"
+                    >
+                      <AiFillInstagram />
+                    </a>
+                  </li>
+                  <li className="social-icons">
+                    <a
+                      href="https://twitter.com/babumiyatcs"
+                      target="_blank"
+                      rel="noreferrer"
+                      className="icon-colour popup-social-icons"
+                    >
+                      <FaXTwitter />
+                    </a>
+                  </li>
+                  <li className="social-icons">
+                    <a
+                      href="https://www.threads.net/@iam_sameer_md_"
+                      target="_blank"
+                      rel="noreferrer"
+                      className="icon-colour popup-social-icons"
+                    >
+                      <FaSquareThreads />
+                    </a>
+                  </li>
+                </ul>
+              </div>
             </div>
           </div>
         )}
