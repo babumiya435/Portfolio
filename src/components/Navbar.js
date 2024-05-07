@@ -64,6 +64,7 @@ function NavBar() {
     // Fetch users data from Express server when component mounts
     axios.get('http://localhost:4000/users')
       .then(response => {
+        console.log(response.data);
         setUsers(response.data);
       })
       .catch(error => {
@@ -91,10 +92,16 @@ function NavBar() {
     });
   };
 
-  const handleSubmit = (event) => {
+  const handleSubmit = async (event) => {
     event.preventDefault();
     // Access form field values from formData state
     console.log('Submitted values:', formData);
+    try {
+      const response = await axios.post('http://localhost:4000/users', formData);
+      console.log(response.data);
+    } catch (error) {
+      console.error('Error:', error);
+    }
     closePopup();
     setIsThankOpen(true);
   }
@@ -138,7 +145,7 @@ import { BsBalloonHeartFill } from "react-icons/bs"; */}
           // <ThankyouFormPopup />
           <div className="popup-container" id="popup-container">
             <div className="popup">
-              <h1> {users} </h1>
+              {/* <h1> {JSON.stringify(users)} </h1> */}
               <span className="close-btn" onClick={closePopup}>&times;</span>
               <h2>Let Me Thank You 👨‍💻</h2>
               <form id="popup-form" onSubmit={handleSubmit}>
