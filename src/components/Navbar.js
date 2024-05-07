@@ -153,16 +153,6 @@ import { BsBalloonHeartFill } from "react-icons/bs"; */}
                 <button className="thank-you-popup-button submit-btn" type="submit">Submit</button>
               </form>
             </div>
-            {/* <div>
-              <h1>User List : users</h1>
-              <ul>
-                {users?.map(user => (
-                  <li key={user?.id}>
-                    {user?.name} - {user?.age}
-                  </li>
-                ))}
-              </ul>
-            </div> */}
           </div>
         )}
         {isThankOpen && (
