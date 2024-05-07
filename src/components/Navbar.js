@@ -1,3 +1,4 @@
+import axios from 'axios';
 import React, { useState, useEffect } from "react";
 import Navbar from "react-bootstrap/Navbar";
 import Nav from "react-bootstrap/Nav";
@@ -47,6 +48,7 @@ function NavBar() {
   const [formData, setFormData] = useState({
     name: '',
   });
+  const [users, setUsers] = useState('test');
 
   useEffect(() => {
     // Your method or logic to be executed when the path changes
@@ -57,6 +59,17 @@ function NavBar() {
       // Any cleanup logic you want to perform when the component is unmounted
     };
   }, [path]);
+
+  useEffect(() => {
+    // Fetch users data from Express server when component mounts
+    axios.get('http://localhost:4000/users')
+      .then(response => {
+        setUsers(response.data);
+      })
+      .catch(error => {
+        console.error('Error fetching users:', error);
+      });
+  }, [isOpen === true]); // Empty dependency array ensures the effect runs only once
 
   const openPopup = () => {
     !isThankOpen && setIsOpen(true);
@@ -125,6 +138,7 @@ import { BsBalloonHeartFill } from "react-icons/bs"; */}
           // <ThankyouFormPopup />
           <div className="popup-container" id="popup-container">
             <div className="popup">
+              <h1> {users} </h1>
               <span className="close-btn" onClick={closePopup}>&times;</span>
               <h2>Let Me Thank You 👨‍💻</h2>
               <form id="popup-form" onSubmit={handleSubmit}>
@@ -136,11 +150,19 @@ import { BsBalloonHeartFill } from "react-icons/bs"; */}
                   value={formData.name}
                   onChange={handleChange}
                   required />
-                {/* <label htmlFor="lname">Last Name:</label>
-                <input type="text" id="lname" name="lname" required /> */}
                 <button className="thank-you-popup-button submit-btn" type="submit">Submit</button>
               </form>
             </div>
+            {/* <div>
+              <h1>User List : users</h1>
+              <ul>
+                {users?.map(user => (
+                  <li key={user?.id}>
+                    {user?.name} - {user?.age}
+                  </li>
+                ))}
+              </ul>
+            </div> */}
           </div>
         )}
         {isThankOpen && (
@@ -160,7 +182,7 @@ import { BsBalloonHeartFill } from "react-icons/bs"; */}
                   Feel free to <b className="yellow">connect </b>with me
                 </p>
                 <ul className="home-about-social-links">
-                <li className="social-icons">
+                  <li className="social-icons">
                     <a
                       href="https://www.instagram.com/iam_sameer_md_"
                       target="_blank"
