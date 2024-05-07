@@ -34,6 +34,7 @@ import {
 import { FaLinkedinIn } from "react-icons/fa";
 import { FaSquareThreads } from "react-icons/fa6";
 import { FaXTwitter } from "react-icons/fa6";
+import ThankyouFormPopup from "./Popups/Thankyou-form-popup"
 
 function NavBar() {
   const location = useLocation();
@@ -121,6 +122,7 @@ import { BsBalloonHeartFill } from "react-icons/bs"; */}
           </ToolTip>
         </Navbar.Brand>
         {isOpen && (
+          // <ThankyouFormPopup />
           <div className="popup-container" id="popup-container">
             <div className="popup">
               <span className="close-btn" onClick={closePopup}>&times;</span>
