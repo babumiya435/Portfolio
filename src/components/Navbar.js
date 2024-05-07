@@ -59,7 +59,7 @@ function NavBar() {
   }, [path]);
 
   const openPopup = () => {
-    setIsOpen(true);
+    !isThankOpen && setIsOpen(true);
   }
 
   const closePopup = () => {
