@@ -48,7 +48,8 @@ function NavBar() {
   const [formData, setFormData] = useState({
     name: '',
   });
-  const [users, setUsers] = useState('test');
+  const [users, setUsers] = useState([]);
+  const [liked, setLiked] = useState(localStorage.getItem('liked'));
 
   useEffect(() => {
     // Your method or logic to be executed when the path changes
@@ -73,7 +74,7 @@ function NavBar() {
   }, [isOpen === true]); // Empty dependency array ensures the effect runs only once
 
   const openPopup = () => {
-    !isThankOpen && setIsOpen(true);
+    (!liked && !isThankOpen) && setIsOpen(true);
   }
 
   const closePopup = () => {
@@ -99,11 +100,13 @@ function NavBar() {
     try {
       const response = await axios.post('http://localhost:4000/users', {...formData, date: new Date()});
       console.log(response.data);
+      localStorage.setItem('liked', true);
+      setLiked(true);
+      setIsThankOpen(true);
     } catch (error) {
       console.error('Error:', error);
     }
     closePopup();
-    setIsThankOpen(true);
   }
 
   function scrollHandler() {
@@ -141,7 +144,7 @@ import { BsBalloonHeartFill } from "react-icons/bs"; */}
             <img id="open-btn" src={myHeart} className="heart" alt="heart" onClick={openPopup} />
           </ToolTip>
         </Navbar.Brand>
-        {isOpen && (
+        { isOpen && (
           // <ThankyouFormPopup />
           <div className="popup-container" id="popup-container">
             <div className="popup">
