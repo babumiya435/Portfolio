@@ -97,7 +97,7 @@ function NavBar() {
     // Access form field values from formData state
     console.log('Submitted values:', formData);
     try {
-      const response = await axios.post('http://localhost:4000/users', formData);
+      const response = await axios.post('http://localhost:4000/users', {...formData, date: new Date()});
       console.log(response.data);
     } catch (error) {
       console.error('Error:', error);
