@@ -277,7 +277,7 @@ import { BsBalloonHeartFill } from "react-icons/bs"; */}
             </div>
           </div>
         )}
-        <Navbar.Brand href="/home" className="d-flex">
+        <Navbar.Brand className="d-flex">
           {/* <Navbar.Brand href="/console" className="d-flex"> */}
           {/* <img src={myImg} className="avatar" alt="avatar" /> */}
           <ToolTip toolTip={toolTipTwo}>
