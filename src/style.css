@@ -1234,7 +1234,6 @@ button:focus {
   flex-direction: column;
   text-transform: capitalize;
   color: floralwhite;
-  margin-right: 20px;
 }
 
 .thank-you-popup-button {
@@ -1322,7 +1321,7 @@ button:focus {
 /* Media query for screens up to 768 pixels wide (mobile devices) */
 @media (max-width: 768px) {
   .notification-badge {
-    top: -8px;
-    left: 184px;
+    top: -10px;
+    left: 186px;
   }
 }
