@@ -81,6 +81,8 @@ function NavBar() {
       .then(response => {
         console.log("GET call data", response.data);
         setUsers(response.data);
+        toolTipTwo.users = response.data;
+        setToolTipTwo(toolTipTwo);
       })
       .catch(error => {
         console.error('Error fetching users:', error);

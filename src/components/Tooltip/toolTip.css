@@ -15,6 +15,7 @@
     white-space: nowrap;
     opacity: 1 !important;
     width: max-content;
+    z-index: 0 !important;
 }
 
 .tooltip-trigger {
@@ -28,13 +29,14 @@
     left: 60%;
     transform: translateX(-50%);
     background-color: #fff;
-    color: red;
+    color: gold;
     padding: 5px 10px;
     border-radius: 4px;
     font-size: 14px;
     white-space: nowrap;
     opacity: 1 !important;
     width: max-content;
+    text-align: justify;
 }
 
 .tooltip-user-likes {
