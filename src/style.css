@@ -1,17 +1,13 @@
 @import url('https://fonts.googleapis.com/css2?family=Indie+Flower&display=swap');
 
 html {
-  --section-background-color: linear-gradient(
-    to bottom left,
-    rgba(17, 16, 16, 0.582),
-    rgba(12, 8, 24, 0.904)
-  );
+  --section-background-color: linear-gradient(to bottom left,
+      rgba(17, 16, 16, 0.582),
+      rgba(12, 8, 24, 0.904));
 
-  --image-gradient: linear-gradient(
-    to bottom left,
-    rgba(17, 16, 16, 0.678),
-    rgba(12, 10, 22, 0.863)
-  );
+  --image-gradient: linear-gradient(to bottom left,
+      rgba(17, 16, 16, 0.678),
+      rgba(12, 10, 22, 0.863));
 
   --imp-text-color: #c770f0;
 }
@@ -148,10 +144,12 @@ button:focus {
     font-size: 1.4rem !important;
     background-color: #181a27 !important;
   }
+
   .navbar-nav .nav-item a::after {
     display: none !important;
   }
 }
+
 .navbar-brand {
   color: rgb(250, 250, 250) !important;
 }
@@ -221,10 +219,14 @@ button:focus {
 /* Home section */
 /* --------- */
 .wave {
-  animation-name: wave-animation; /* Refers to the name of your @keyframes element below */
-  animation-duration: 2.1s; /* Change to speed up or slow down */
-  animation-iteration-count: infinite; /* Never stop waving :) */
-  transform-origin: 70% 70%; /* Pivot around the bottom-left palm */
+  animation-name: wave-animation;
+  /* Refers to the name of your @keyframes element below */
+  animation-duration: 2.1s;
+  /* Change to speed up or slow down */
+  animation-iteration-count: infinite;
+  /* Never stop waving :) */
+  transform-origin: 70% 70%;
+  /* Pivot around the bottom-left palm */
   display: inline-block;
 }
 
@@ -232,28 +234,38 @@ button:focus {
   0% {
     transform: rotate(0deg);
   }
+
   10% {
     transform: rotate(14deg);
-  } /* The following five values can be played with to make the waving more or less extreme */
+  }
+
+  /* The following five values can be played with to make the waving more or less extreme */
   20% {
     transform: rotate(-8deg);
   }
+
   30% {
     transform: rotate(14deg);
   }
+
   40% {
     transform: rotate(-4deg);
   }
+
   50% {
     transform: rotate(10deg);
   }
+
   60% {
     transform: rotate(0deg);
-  } /* Reset for the last half to pause */
+  }
+
+  /* Reset for the last half to pause */
   100% {
     transform: rotate(0deg);
   }
 }
+
 #tsparticles {
   position: fixed !important;
   background-repeat: no-repeat !important;
@@ -263,7 +275,7 @@ button:focus {
 }
 
 .home-header {
-  padding-top: 80px !important;
+  padding-top: 0px !important;
 }
 
 .home-section {
@@ -301,6 +313,7 @@ button:focus {
   color: #be6adf !important;
   font-weight: 600 !important;
 }
+
 .Typewriter__cursor {
   font-size: 2.4em !important;
   color: #b562d6 !important;
@@ -312,6 +325,7 @@ button:focus {
     font-weight: 500 !important;
     position: absolute !important;
   }
+
   .Typewriter__cursor {
     display: none !important;
   }
@@ -319,14 +333,7 @@ button:focus {
 
 .myAvtar {
   justify-content: center !important;
-  padding-top: 9em !important;
-}
-
-@media (max-width: 767px) {
-  .myAvtar {
-    padding-top: 2em !important;
-    padding-bottom: 2em !important;
-  }
+  padding-top: 0px !important;
 }
 
 .home-about-section {
@@ -335,7 +342,7 @@ button:focus {
 
 .home-about-description {
   color: white !important;
-  padding-top: 100px !important;
+  padding-top: 0px !important;
   padding-bottom: 20px !important;
   text-align: center;
 }
@@ -415,8 +422,9 @@ button:focus {
   background-color: rgb(10, 4, 22);
   bottom: 0 !important;
   padding-top: 10px !important;
-  padding-bottom: 8px !important ;
+  padding-bottom: 8px !important;
 }
+
 .footer-copywright {
   text-align: center !important;
 }
@@ -442,6 +450,7 @@ button:focus {
   margin-top: 0.5em !important;
   margin-bottom: 0.5em !important;
 }
+
 .footer-icons {
   margin-top: 0.5em !important;
   margin-bottom: 0.5em !important;
@@ -459,6 +468,7 @@ button:focus {
 .blockquote-text {
   color: #FFDD43 !important;
 }
+
 /* --------- */
 /* Projects */
 /* --------- */
@@ -486,6 +496,7 @@ button:focus {
   height: 100% !important;
   cursor: pointer;
 }
+
 .project-card-view:hover {
   transform: scale(1.02) !important;
   overflow: hidden !important;
@@ -546,10 +557,12 @@ button:focus {
   background-color: #6d20c5d7 !important;
   border-color: #6d20c5d7 !important;
 }
+
 .btn:focus {
   outline: none !important;
   box-shadow: none !important;
 }
+
 .project-heading {
   color: white !important;
   font-size: 2.3em !important;
@@ -595,6 +608,7 @@ button:focus {
   overflow: hidden !important;
   border: 2.2px solid rgba(197, 115, 230, 0.883) !important;
 }
+
 .tech-icon-images {
   padding: 20px !important;
   line-height: 1.6 !important;
@@ -617,6 +631,7 @@ button:focus {
     padding-top: 0 !important;
   }
 }
+
 /* --------- */
 /* Resume */
 /* --------- */
@@ -654,6 +669,7 @@ button:focus {
     padding-left: 15px !important;
   }
 }
+
 .resume .resume-title {
   font-size: 2em;
   font-weight: 700;
@@ -730,10 +746,12 @@ button:focus {
   animation-fill-mode: forwards;
   animation-duration: 0.85s;
 }
+
 @keyframes likeAnimation {
   0% {
     transform: scale(1.5);
   }
+
   100% {
     transform: scale(1);
   }
@@ -757,6 +775,7 @@ button:focus {
   background-color: #a24dd386 !important;
   border-color: #a24dd386 !important;
 }
+
 .fork-btn-inner::after {
   display: none !important;
 }
@@ -822,11 +841,13 @@ button:focus {
   transition: all 0.5s ease 0s !important;
   height: 100% !important;
 }
+
 .tech-learning-card-view:hover {
   transform: scale(1.02) !important;
   overflow: hidden !important;
   box-shadow: 0 4px 4px 5px rgba(129, 72, 144, 0.561) !important;
 }
+
 .tech-learning-heading {
   color: white !important;
   font-size: 2.3em !important;
@@ -938,40 +959,53 @@ button:focus {
   font-family: 'Indie Flower';
   padding: 12px;
   background-color: white;
-  color: #00008B; /* Text color */
+  color: #00008B;
+  /* Text color */
   /* text-shadow: 1px 1px 0 #888, 1px 1px 0 #555; Multiple shadows to create a handwritten look */
 }
 
 /* Styling the notebook container */
 .notebook {
   text-align: center;
-  margin: 50px auto; /* Center the notebook */
-  background-color: #f4f1ea; /* Notebook background color */
-  border: 5px solid #b7a48b; /* Notebook border */
-  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1); /* Adding shadow for depth */
-  position: relative; /* Positioning for the cover and pages */
+  margin: 50px auto;
+  /* Center the notebook */
+  background-color: #f4f1ea;
+  /* Notebook background color */
+  border: 5px solid #b7a48b;
+  /* Notebook border */
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+  /* Adding shadow for depth */
+  position: relative;
+  /* Positioning for the cover and pages */
 }
 
 /* Styling the notebook cover */
 .notebook-cover {
   width: 100%;
   height: 100%;
-  background-color: #fff; /* Cover background color */
+  background-color: #fff;
+  /* Cover background color */
   position: absolute;
-  z-index: 1; /* Placing the cover behind the pages */
+  z-index: 1;
+  /* Placing the cover behind the pages */
   top: 0;
   left: 0;
-  border-top: 5px solid #b7a48b; /* Top border for the cover */
-  border-bottom: 5px solid #b7a48b; /* Bottom border for the cover */
+  border-top: 5px solid #b7a48b;
+  /* Top border for the cover */
+  border-bottom: 5px solid #b7a48b;
+  /* Bottom border for the cover */
 }
 
 /* Styling the notebook pages */
 .notebook-page {
   color: #00008B;
-  padding: 30px 0px 30px 0px; /* Padding for content inside the page */
-  background-color: #fff; /* Page background color */
+  padding: 30px 0px 30px 0px;
+  /* Padding for content inside the page */
+  background-color: #fff;
+  /* Page background color */
   position: relative;
-  z-index: 2; /* Placing the pages on top of the cover */
+  z-index: 2;
+  /* Placing the pages on top of the cover */
 }
 
 .content-section {
@@ -999,8 +1033,8 @@ button:focus {
   width: 760px;
 }
 
-.container > .syntax-highlighter {
-  width:100%;
+.container>.syntax-highlighter {
+  width: 100%;
   height: 100%;
   color: white !important;
   background-color: #030003;
@@ -1015,14 +1049,15 @@ button:focus {
   text-align: left !important;
 }
 
-.container > .syntax-highlighter .language-javascript {
+.container>.syntax-highlighter .language-javascript {
   color: white !important;
 }
-.container > .syntax-highlighter .language-javascript > span:hover {
+
+.container>.syntax-highlighter .language-javascript>span:hover {
   background-color: rgba(224, 224, 173, 0.2) !important;
 }
 
-.container > .syntax-highlighter .language-javascript .linenumber {
+.container>.syntax-highlighter .language-javascript .linenumber {
   color: rgb(126, 120, 135) !important;
   margin-left: 15px;
   margin-right: 15px;
@@ -1030,7 +1065,7 @@ button:focus {
   border-right: 2px solid rgb(126, 120, 135);
 }
 
-.container > .syntax-highlighter .language-javascript .linenumber:hover {
+.container>.syntax-highlighter .language-javascript .linenumber:hover {
   color: rgb(213, 214, 133) !important;
   margin-left: 15px;
   margin-right: 15px;
@@ -1093,22 +1128,25 @@ button:focus {
 }
 
 @keyframes rotate {
-  0% {--a: 0deg}
-  100% {--a: 360deg}
+  0% {
+    --a: 0deg
+  }
+
+  100% {
+    --a: 360deg
+  }
 }
 
 .anime {
   width: 310px;
   height: 339px;
   position: relative;
-  background: repeating-conic-gradient(
-    from var(--a),
-    white 0%,
-    #e81416  5%,
-    transparent 5%,
-    transparent 40%,
-    #7FFFD4 50%
-  );
+  background: repeating-conic-gradient(from var(--a),
+      white 0%,
+      #e81416 5%,
+      transparent 5%,
+      transparent 40%,
+      #7FFFD4 50%);
   animation: rotate 4s linear infinite;
   border-radius: 10px;
 }
@@ -1133,10 +1171,13 @@ button:focus {
 }
 
 .fixedButton {
-  position:sticky;
-  top: 20px; /* Adjust as needed */
-  right: 20px; /* Adjust as needed */
-  z-index: 1000; /* Ensure it's above other content */
+  position: sticky;
+  top: 20px;
+  /* Adjust as needed */
+  right: 20px;
+  /* Adjust as needed */
+  z-index: 1000;
+  /* Ensure it's above other content */
   /* Additional styles for the button */
   background-color: #007bff;
   color: white;
@@ -1175,8 +1216,8 @@ button:focus {
 }
 
 .popup {
-  padding: 40px;
-  width: 300px;
+  padding: 20px;
+  width: 450px;
   height: 100%;
   background: linear-gradient(180deg, #56d0eb 0%, #f484d6 100%);
   box-shadow: 0px 8px 16px -3px rgba(122, 216, 235, 0.7);
@@ -1224,9 +1265,9 @@ button:focus {
 
 .thank-you-popup {
   padding: 20px;
-  width: 300px;
+  width: 680px;
   height: 100%;
-  background: linear-gradient(180deg, #eb7ad3 0%, #6FC5D6 100%);
+  background: linear-gradient(180deg, #56d0eb 0%, #f484d6 100%);
   box-shadow: 0px 8px 16px -3px rgba(122, 216, 235, 0.7);
   border: none;
   border-radius: 12px;
@@ -1253,8 +1294,9 @@ button:focus {
 
 .yellow {
   color: yellow;
-  
+
 }
+
 .font-style-cursive {
   font-family: "Sofia", sans-serif;
   font-size: 30px;
@@ -1293,7 +1335,7 @@ button:focus {
 }
 
 .notification-badge--show {
-  transition-timing-function: cubic-bezier(0,0,.2,1);
+  transition-timing-function: cubic-bezier(0, 0, .2, 1);
   transition-duration: 167ms;
   opacity: 1;
   transform: scale(1);
@@ -1312,16 +1354,44 @@ button:focus {
 
 .close-icon {
   display: flex;
-  color: powderblue;
+  color: red;
   width: 30px;
   height: 30px;
   cursor: pointer;
 }
 
+.no-scroll {
+  overflow: hidden;
+}
+
+
+
+/* ------------------ Mobile View ------------------------ */
+
 /* Media query for screens up to 768 pixels wide (mobile devices) */
-@media (max-width: 768px) {
+@media (max-width: 767px) {
   .notification-badge {
     top: -10px;
     left: 186px;
+  }
+}
+
+@media (max-width: 767px) {
+  .myAvtar {
+    padding-top: 0px !important;
+    padding-bottom: 0px !important;
+  }
+}
+
+@media (max-width: 767px) {
+  .thank-you-popup {
+    width: 300px;
+  }
+}
+
+@media (max-width: 767px) {
+  .popup {
+    width: 330px;
+    padding: 10px;
   }
 }
