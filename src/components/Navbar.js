@@ -50,11 +50,18 @@ function NavBar() {
   });
   const [toolTipOne, setToolTipOne] = useState({
     default: true,
-    text : "Hello, I hope you find me likable 🙋‍♂️"
+    text: "Hello, I hope you find me likable 🙋‍♂️",
+    users: null
   });
   const [toolTipTwo, setToolTipTwo] = useState({
     default: false,
-    text : "Users Data"
+    text: "Likes from Friends",
+    users: [
+      {
+        "date": "2024-05-08T17:34:07.281Z",
+        "name": "Sameer Mohammad"
+      }
+    ]
   });
   const [users, setUsers] = useState([]);
   const [liked, setLiked] = useState(localStorage.getItem('liked'));
@@ -72,7 +79,7 @@ function NavBar() {
   const fetchUserData = () => {
     axios.get('https://portfolio-be-neon.vercel.app/users')
       .then(response => {
-        console.log(response.data);
+        console.log("GET call data", response.data);
         setUsers(response.data);
       })
       .catch(error => {
@@ -94,7 +101,7 @@ function NavBar() {
   }, []); // Empty dependency array ensures the effect runs only once
 
   const openPopup = () => {
-    if (!liked && !isThankOpen){
+    if (!liked && !isThankOpen) {
       // fetchUserData();
       setIsOpen(true);
     }
@@ -119,14 +126,16 @@ function NavBar() {
   const handleSubmit = async (event) => {
     event.preventDefault();
     // Access form field values from formData state
-    console.log('Submitted values:', formData);
-    localStorage.setItem('liked', true);
+    // console.log('Submitted values:', formData);
+    // localStorage.setItem('liked', true);
     try {
-      const response = await axios.post('https://portfolio-be-neon.vercel.app/users', {...formData, date: new Date()});
+      const response = await axios.post('https://portfolio-be-neon.vercel.app/users', { ...formData, date: new Date() });
       console.log(response.data);
       localStorage.setItem('liked', true);
       setLiked(true);
       setIsThankOpen(true);
+      fetchUserData();
+      console.log('POST call data', formData);
     } catch (error) {
       console.error('Error:', error);
     }
@@ -168,7 +177,7 @@ import { BsBalloonHeartFill } from "react-icons/bs"; */}
             <img id="open-btn" src={myHeart} className="heart" alt="heart" onClick={openPopup} />
           </ToolTip>
         </Navbar.Brand>
-        { (!liked && isOpen) && (
+        {(!liked && isOpen) && (
           // <ThankyouFormPopup />
           <div className="popup-container" id="popup-container">
             <div className="popup">
