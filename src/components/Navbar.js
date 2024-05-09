@@ -65,6 +65,7 @@ function NavBar() {
   });
   const [users, setUsers] = useState([]);
   const [liked, setLiked] = useState(localStorage.getItem('liked'));
+  const [likedPerson, setlikedPerson] = useState(localStorage.getItem('likedPerson'));
 
   useEffect(() => {
     // Your method or logic to be executed when the path changes
@@ -106,6 +107,8 @@ function NavBar() {
     if (!liked && !isThankOpen) {
       // fetchUserData();
       setIsOpen(true);
+    } else {
+      setIsThankOpen(true);
     }
   }
 
@@ -134,7 +137,9 @@ function NavBar() {
       const response = await axios.post('https://portfolio-be-neon.vercel.app/users', { ...formData, date: new Date() });
       console.log(response.data);
       localStorage.setItem('liked', true);
+      localStorage.setItem('likedPerson', formData?.name);
       setLiked(true);
+      setlikedPerson(formData?.name);
       setIsThankOpen(true);
       fetchUserData();
       console.log('POST call data', formData);
@@ -200,12 +205,12 @@ import { BsBalloonHeartFill } from "react-icons/bs"; */}
             </div>
           </div>
         )}
-        {isThankOpen && (
+        {likedPerson && liked && isThankOpen && (
           <div className="popup-container" id="popup-container">
             <div className="thank-you-popup">
               <div>
                 <span className="close-btn" onClick={isThankClose}>&times;</span>
-                <h2>✨I'm truly grateful for your support, <b className="font-effect-neon">{formData.name}</b>.</h2>
+                <h2>✨I'm truly grateful for your support, <b className="font-effect-neon">{likedPerson}</b>.</h2>
                 {/* <h2 className="font-effect-neon">{formData.name}</h2> */}
                 {/* <h2 className="font-effect-outline">{formData.name}</h2>
                 <h2 className="font-effect-emboss">{formData.name}</h2>
