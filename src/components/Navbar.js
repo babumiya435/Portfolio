@@ -81,9 +81,10 @@ function NavBar() {
   const fetchUserData = () => {
     axios.get('https://portfolio-be-neon.vercel.app/users')
       .then(response => {
-        console.log("GET call data", response.data);
-        setUsers(response.data);
-        toolTipTwo.users = response.data;
+        console.log("GET call data", response?.data);
+        setUsers(response?.data);
+        setlikesCounter(response?.data?.length)
+        toolTipTwo.users = response?.data;
         setToolTipTwo(toolTipTwo);
       })
       .catch(error => {
@@ -284,8 +285,8 @@ import { BsBalloonHeartFill } from "react-icons/bs"; */}
           <ToolTip toolTip={toolTipTwo}>
             <img id="open-btn" src={myImg} className="avatar" alt="avatar" />
           </ToolTip>
-          <span class="notification-badge notification-badge--show ">
-            <span aria-hidden="true" class="notification-badge__count ">1</span>
+          <span className="notification-badge notification-badge--show ">
+            <span aria-hidden="true" className="notification-badge__count ">{likesCounter}</span>
           </span>
         </Navbar.Brand>
         {/* <Navbar.Brand>
