@@ -1223,7 +1223,7 @@ button:focus {
 }
 
 .thank-you-popup {
-  padding: 40px;
+  padding: 20px;
   width: 300px;
   height: 100%;
   background: linear-gradient(180deg, #eb7ad3 0%, #6FC5D6 100%);
@@ -1234,6 +1234,7 @@ button:focus {
   flex-direction: column;
   text-transform: capitalize;
   color: floralwhite;
+  margin-right: 20px;
 }
 
 .thank-you-popup-button {
@@ -1275,8 +1276,8 @@ button:focus {
 /* ----------------- Like Notification ---------------------- */
 
 .notification-badge {
-  top: 20px;
-  left: 170px;
+  top: 16px;
+  left: 174px;
   text-align: center;
   border: none;
   box-shadow: none;
@@ -1301,24 +1302,27 @@ button:focus {
 
 .notification-badge__count {
   color: #fff !important;
-  font-weight: var(--artdeco-reset-typography-font-weight-bold);
-  font-size: 1.2rem;
-  line-height: 1.33333;
+  font-weight: bolder;
+  font-size: 20px;
+  line-height: 1.11111;
   position: relative;
   display: block;
   white-space: nowrap;
   font-family: var(--artdeco-typography-sans);
 }
 
-.mobile {
-  top: -4px;
-  left: 184px;
+.close-icon {
+  display: flex;
+  color: powderblue;
+  width: 30px;
+  height: 30px;
+  cursor: pointer;
 }
 
 /* Media query for screens up to 768 pixels wide (mobile devices) */
 @media (max-width: 768px) {
   .notification-badge {
-    top: 0px;
-    left: 180px;
+    top: -8px;
+    left: 184px;
   }
 }

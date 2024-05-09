@@ -1,5 +1,5 @@
 import axios from 'axios';
-import React, { useState, useEffect } from "react";
+import React, { useState, useEffect, useRef } from "react";
 import Navbar from "react-bootstrap/Navbar";
 import Nav from "react-bootstrap/Nav";
 import Container from "react-bootstrap/Container";
@@ -36,6 +36,7 @@ import { FaLinkedinIn } from "react-icons/fa";
 import { FaSquareThreads } from "react-icons/fa6";
 import { FaXTwitter } from "react-icons/fa6";
 import ThankyouFormPopup from "./Popups/Thankyou-form-popup"
+import { CgCloseO } from "react-icons/cg";
 
 function NavBar() {
   const location = useLocation();
@@ -67,6 +68,7 @@ function NavBar() {
   const [liked, setLiked] = useState(localStorage.getItem('liked'));
   const [likedPerson, setlikedPerson] = useState(localStorage.getItem('likedPerson'));
   const [likesCounter, setlikesCounter] = useState(0);
+  const popupRef = useRef(null);
 
   useEffect(() => {
     // Your method or logic to be executed when the path changes
@@ -104,6 +106,25 @@ function NavBar() {
     //   });
     fetchUserData();
   }, []); // Empty dependency array ensures the effect runs only once
+
+  useEffect(() => {
+    function handleClickOutside(event) {
+      if (popupRef.current && !popupRef.current.contains(event.target)) {
+        console.log('Clicked outside of the popup');
+        // Close or hide the popup here
+        isOpen && setIsOpen(false);
+        isThankOpen && setIsThankOpen(false);
+      }
+    }
+
+    // Add event listener when component mounts
+    document.addEventListener('click', handleClickOutside);
+
+    // Remove event listener when component unmounts
+    return () => {
+      document.removeEventListener('click', handleClickOutside);
+    };
+  },); // Empty dependency array ensures the effect runs only once
 
   const openPopup = () => {
     if (!liked && !isThankOpen) {
@@ -188,10 +209,11 @@ import { BsBalloonHeartFill } from "react-icons/bs"; */}
         </Navbar.Brand>
         {(!liked && isOpen) && (
           // <ThankyouFormPopup />
-          <div className="popup-container" id="popup-container">
+          <div className="popup-container" id="popup-container" ref={popupRef}>
             <div className="popup">
               {/* <h1> {JSON.stringify(users)} </h1> */}
-              <span className="close-btn" onClick={closePopup}>&times;</span>
+              <CgCloseO onClick={closePopup}/>
+              {/* <span className="close-btn" onClick={closePopup}>&times;</span> */}
               <h2>Let Me Thank You 👨‍💻</h2>
               <form id="popup-form" onSubmit={handleSubmit}>
                 <label htmlFor="fname">Please Enter Your Name:</label>
@@ -208,10 +230,11 @@ import { BsBalloonHeartFill } from "react-icons/bs"; */}
           </div>
         )}
         {likedPerson && liked && isThankOpen && (
-          <div className="popup-container" id="popup-container">
+          <div className="popup-container" id="popup-container" ref={popupRef}>
             <div className="thank-you-popup">
               <div>
-                <span className="close-btn" onClick={isThankClose}>&times;</span>
+              <CgCloseO onClick={isThankClose} fill='red' className='close-icon'/>
+                {/* <span className="close-btn" onClick={isThankClose}>&times;</span> */}
                 <h2>✨I'm truly grateful for your support, <b className="font-effect-neon">{likedPerson}</b>.</h2>
                 {/* <h2 className="font-effect-neon">{formData.name}</h2> */}
                 {/* <h2 className="font-effect-outline">{formData.name}</h2>
