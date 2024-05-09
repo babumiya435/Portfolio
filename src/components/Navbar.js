@@ -141,9 +141,9 @@ function NavBar() {
     document.body.classList.add('no-scroll'); // Add class to disable scrolling
   }
 
-  const closePopup = () => {
+  const closePopup = (key) => {
+    (key !== 'submit') && document.body.classList.remove('no-scroll'); // Remove class to enable scrolling
     setIsOpen(false);
-    document.body.classList.remove('no-scroll'); // Remove class to enable scrolling
   }
 
   const isThankClose = () => {
@@ -177,7 +177,7 @@ function NavBar() {
     } catch (error) {
       console.error('Error:', error);
     }
-    closePopup();
+    closePopup('submit');
   }
 
   function scrollHandler() {

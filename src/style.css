@@ -1265,7 +1265,7 @@ button:focus {
 
 .thank-you-popup {
   padding: 20px;
-  width: 680px;
+  width: 650px;
   height: 100%;
   background: linear-gradient(180deg, #56d0eb 0%, #f484d6 100%);
   box-shadow: 0px 8px 16px -3px rgba(122, 216, 235, 0.7);
