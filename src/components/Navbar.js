@@ -132,13 +132,17 @@ function NavBar() {
   },); // Empty dependency array ensures the effect runs only once
 
   const openPopup = () => {
-    if (!liked && !isThankOpen) {
-      // fetchUserData();
-      setIsOpen(true);
-    } else {
-      setIsThankOpen(true);
-    }
-    document.body.classList.add('no-scroll'); // Add class to disable scrolling
+    window.scrollTo({ top: 0, behavior: 'smooth' }); // Scroll to top of the page
+    setTimeout(() => {
+      if (!liked && !isThankOpen) {
+        // fetchUserData();
+        setIsOpen(true);
+      } else {
+        setIsThankOpen(true);
+      }
+      document.body.classList.add('no-scroll'); // Add class to disable scrolling
+    }, 1000); // Adjust the timeout duration as needed
+    
   }
 
   const closePopup = (key) => {
