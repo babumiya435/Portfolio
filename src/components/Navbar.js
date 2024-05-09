@@ -37,6 +37,10 @@ import { FaSquareThreads } from "react-icons/fa6";
 import { FaXTwitter } from "react-icons/fa6";
 import ThankyouFormPopup from "./Popups/Thankyou-form-popup"
 import { CgCloseO } from "react-icons/cg";
+import { VscCloseAll } from "react-icons/vsc";
+import { IoMdCloseCircle } from "react-icons/io";
+import { AiTwotoneCloseCircle } from "react-icons/ai";
+import { LuShieldClose } from "react-icons/lu";
 
 function NavBar() {
   const location = useLocation();
@@ -112,8 +116,9 @@ function NavBar() {
       if (popupRef.current && !popupRef.current.contains(event.target)) {
         console.log('Clicked outside of the popup');
         // Close or hide the popup here
-        isOpen && setIsOpen(false);
-        isThankOpen && setIsThankOpen(false);
+        isOpen && closePopup();
+        isThankOpen && isThankClose();
+        
       }
     }
 
@@ -133,14 +138,17 @@ function NavBar() {
     } else {
       setIsThankOpen(true);
     }
+    document.body.classList.add('no-scroll'); // Add class to disable scrolling
   }
 
   const closePopup = () => {
     setIsOpen(false);
+    document.body.classList.remove('no-scroll'); // Remove class to enable scrolling
   }
 
   const isThankClose = () => {
     setIsThankOpen(false);
+    document.body.classList.remove('no-scroll'); // Remove class to enable scrolling
   }
 
   const handleChange = (event) => {
@@ -212,7 +220,7 @@ import { BsBalloonHeartFill } from "react-icons/bs"; */}
           <div className="popup-container" id="popup-container" ref={popupRef}>
             <div className="popup">
               {/* <h1> {JSON.stringify(users)} </h1> */}
-              <CgCloseO onClick={closePopup}/>
+              <LuShieldClose onClick={closePopup} className='close-icon'/>
               {/* <span className="close-btn" onClick={closePopup}>&times;</span> */}
               <h2>Let Me Thank You 👨‍💻</h2>
               <form id="popup-form" onSubmit={handleSubmit}>
@@ -233,7 +241,7 @@ import { BsBalloonHeartFill } from "react-icons/bs"; */}
           <div className="popup-container" id="popup-container" ref={popupRef}>
             <div className="thank-you-popup">
               <div>
-              <CgCloseO onClick={isThankClose} fill='red' className='close-icon'/>
+              <LuShieldClose onClick={isThankClose} className='close-icon'/>
                 {/* <span className="close-btn" onClick={isThankClose}>&times;</span> */}
                 <h2>✨I'm truly grateful for your support, <b className="font-effect-neon">{likedPerson}</b>.</h2>
                 {/* <h2 className="font-effect-neon">{formData.name}</h2> */}
