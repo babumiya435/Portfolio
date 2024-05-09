@@ -48,6 +48,14 @@ function NavBar() {
   const [formData, setFormData] = useState({
     name: '',
   });
+  const [toolTipOne, setToolTipOne] = useState({
+    default: true,
+    text : "Hello, I hope you find me likable 🙋‍♂️"
+  });
+  const [toolTipTwo, setToolTipTwo] = useState({
+    default: false,
+    text : "Users Data"
+  });
   const [users, setUsers] = useState([]);
   const [liked, setLiked] = useState(localStorage.getItem('liked'));
 
@@ -61,9 +69,8 @@ function NavBar() {
     };
   }, [path]);
 
-  useEffect(() => {
-    // Fetch users data from Express server when component mounts
-    axios.get('http://localhost:4000/users')
+  const fetchUserData = () => {
+    axios.get('https://portfolio-be-neon.vercel.app/users')
       .then(response => {
         console.log(response.data);
         setUsers(response.data);
@@ -71,10 +78,26 @@ function NavBar() {
       .catch(error => {
         console.error('Error fetching users:', error);
       });
-  }, [isOpen === true]); // Empty dependency array ensures the effect runs only once
+  }
+  useEffect(() => {
+    // Fetch users data from Express server when component mounts
+    //https://portfolio-be-neon.vercel.app/users
+    // axios.get('https://portfolio-be-neon.vercel.app/users')
+    //   .then(response => {
+    //     console.log(response.data);
+    //     setUsers(response.data);
+    //   })
+    //   .catch(error => {
+    //     console.error('Error fetching users:', error);
+    //   });
+    fetchUserData();
+  }, []); // Empty dependency array ensures the effect runs only once
 
   const openPopup = () => {
-    (!liked && !isThankOpen) && setIsOpen(true);
+    if (!liked && !isThankOpen){
+      // fetchUserData();
+      setIsOpen(true);
+    }
   }
 
   const closePopup = () => {
@@ -97,8 +120,9 @@ function NavBar() {
     event.preventDefault();
     // Access form field values from formData state
     console.log('Submitted values:', formData);
+    localStorage.setItem('liked', true);
     try {
-      const response = await axios.post('http://localhost:4000/users', {...formData, date: new Date()});
+      const response = await axios.post('https://portfolio-be-neon.vercel.app/users', {...formData, date: new Date()});
       console.log(response.data);
       localStorage.setItem('liked', true);
       setLiked(true);
@@ -140,11 +164,11 @@ import { BsBalloonHeartFill } from "react-icons/bs"; */}
           <BsBalloonHeartFill className="heart" fill="red"/>
         </Navbar.Brand> */}
         <Navbar.Brand className="d-flex">
-          <ToolTip toolTipText="Hello, I hope you find me likable 🙋‍♂️">
+          <ToolTip toolTip={toolTipOne}>
             <img id="open-btn" src={myHeart} className="heart" alt="heart" onClick={openPopup} />
           </ToolTip>
         </Navbar.Brand>
-        { isOpen && (
+        { (!liked && isOpen) && (
           // <ThankyouFormPopup />
           <div className="popup-container" id="popup-container">
             <div className="popup">
@@ -239,7 +263,10 @@ import { BsBalloonHeartFill } from "react-icons/bs"; */}
         )}
         <Navbar.Brand href="/home" className="d-flex">
           {/* <Navbar.Brand href="/console" className="d-flex"> */}
-          <img src={myImg} className="avatar" alt="avatar" />
+          {/* <img src={myImg} className="avatar" alt="avatar" /> */}
+          <ToolTip toolTip={toolTipTwo}>
+            <img id="open-btn" src={myImg} className="avatar" alt="avatar" />
+          </ToolTip>
         </Navbar.Brand>
         {/* <Navbar.Brand>
           <LikeCounter />
