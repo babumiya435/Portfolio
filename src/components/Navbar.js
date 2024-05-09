@@ -66,6 +66,7 @@ function NavBar() {
   const [users, setUsers] = useState([]);
   const [liked, setLiked] = useState(localStorage.getItem('liked'));
   const [likedPerson, setlikedPerson] = useState(localStorage.getItem('likedPerson'));
+  const [likesCounter, setlikesCounter] = useState(0);
 
   useEffect(() => {
     // Your method or logic to be executed when the path changes
@@ -283,6 +284,9 @@ import { BsBalloonHeartFill } from "react-icons/bs"; */}
           <ToolTip toolTip={toolTipTwo}>
             <img id="open-btn" src={myImg} className="avatar" alt="avatar" />
           </ToolTip>
+          <span class="notification-badge notification-badge--show ">
+            <span aria-hidden="true" class="notification-badge__count ">1</span>
+          </span>
         </Navbar.Brand>
         {/* <Navbar.Brand>
           <LikeCounter />
