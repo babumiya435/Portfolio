@@ -19,7 +19,16 @@ const ToolTip = ({ toolTip, children }) => {
                 onMouseLeave={hideToolTip}>
                 {children}
             </div>
-            {isToolTipVisible && <div className="tooltip">{toolTip?.text}</div>}
+            {isToolTipVisible && (<div className={toolTip?.default ? "tooltip": "tooltip-user-likes"}>{toolTip?.text}</div>)}
+            {!toolTip?.default && (<div className="tooltip-user">
+                <ol className="p-l-12">
+                    {toolTip?.users?.map((user, index)=>(
+                        <li key={index + "id"}>
+                            test
+                        </li>
+                    ))}
+                </ol>
+            </div>)}
         </div>
     );
 };
