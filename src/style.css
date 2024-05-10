@@ -409,6 +409,8 @@ button:focus {
   display: inline-block !important;
   padding-right: 15px;
   padding-left: 15px;
+  padding-bottom: 15px;
+  line-height: 1.29999;
 }
 
 .icon-colour {
