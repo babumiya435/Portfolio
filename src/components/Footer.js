@@ -8,6 +8,7 @@ import { FaLinkedinIn } from "react-icons/fa";
 import { FaSquareThreads } from "react-icons/fa6";
 import myImg from "../Assets/svg/made-with-react.svg";
 import { FaXTwitter } from "react-icons/fa6";
+import { FaYoutube } from "react-icons/fa";
 
 function Footer() {
   let date = new Date();
@@ -47,6 +48,16 @@ function Footer() {
                 rel="noopener noreferrer"
               >
                 <AiFillGithub />
+              </a>
+            </li>
+            <li className="social-icons">
+              <a
+                href="https://www.youtube.com/channel/UCdmJ52LdmWRHCQN0h2rs4tA"
+                style={{ color: "white" }}
+                target="_blank" 
+                rel="noopener noreferrer"
+              >
+                <FaYoutube />
               </a>
             </li>
             <li className="social-icons">

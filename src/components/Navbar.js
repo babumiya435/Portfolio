@@ -41,6 +41,7 @@ import { VscCloseAll } from "react-icons/vsc";
 import { IoMdCloseCircle } from "react-icons/io";
 import { AiTwotoneCloseCircle } from "react-icons/ai";
 import { LuShieldClose } from "react-icons/lu";
+import { FaYoutube } from "react-icons/fa";
 
 function NavBar() {
   const location = useLocation();
@@ -287,6 +288,16 @@ import { BsBalloonHeartFill } from "react-icons/bs"; */}
                       className="icon-colour popup-social-icons"
                     >
                       <AiFillGithub />
+                    </a>
+                  </li>
+                  <li className="social-icons">
+                    <a
+                      href="https://www.youtube.com/channel/UCdmJ52LdmWRHCQN0h2rs4tA"
+                      target="_blank"
+                      rel="noreferrer"
+                      className="icon-colour popup-social-icons"
+                    >
+                      <FaYoutube />
                     </a>
                   </li>
                   <li className="social-icons">
