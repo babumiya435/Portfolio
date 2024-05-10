@@ -227,7 +227,7 @@ import { BsBalloonHeartFill } from "react-icons/bs"; */}
               {/* <h1> {JSON.stringify(users)} </h1> */}
               <LuShieldClose onClick={closePopup} className='close-icon'/>
               {/* <span className="close-btn" onClick={closePopup}>&times;</span> */}
-              <h2>Let Me Thank You 👨‍💻</h2>
+              <h2>Let Me Thank You</h2>
               <form id="popup-form" onSubmit={handleSubmit}>
                 <label htmlFor="fname">Please Enter Your Name:</label>
                 <input
