@@ -236,6 +236,7 @@ import { BsBalloonHeartFill } from "react-icons/bs"; */}
                   name="name"
                   value={formData.name}
                   onChange={handleChange}
+                  autocomplete="off"
                   required />
                 <button className="thank-you-popup-button submit-btn" type="submit">Submit</button>
               </form>
