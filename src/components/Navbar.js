@@ -225,7 +225,7 @@ import { BsBalloonHeartFill } from "react-icons/bs"; */}
           <div className="popup-container" id="popup-container" ref={popupRef}>
             <div className="popup">
               {/* <h1> {JSON.stringify(users)} </h1> */}
-              <LuShieldClose onClick={closePopup} className='close-icon'/>
+              <AiTwotoneCloseCircle onClick={closePopup} className='close-icon'/>
               {/* <span className="close-btn" onClick={closePopup}>&times;</span> */}
               <h2>Let Me Thank You</h2>
               <form id="popup-form" onSubmit={handleSubmit}>
@@ -247,7 +247,7 @@ import { BsBalloonHeartFill } from "react-icons/bs"; */}
           <div className="popup-container" id="popup-container" ref={popupRef}>
             <div className="thank-you-popup">
               <div>
-              <LuShieldClose onClick={isThankClose} className='close-icon'/>
+              <AiTwotoneCloseCircle onClick={isThankClose} className='close-icon'/>
                 {/* <span className="close-btn" onClick={isThankClose}>&times;</span> */}
                 <h2>✨I'm truly grateful for your support, <b className="font-effect-neon">{likedPerson}</b>.</h2>
                 {/* <h2 className="font-effect-neon">{formData.name}</h2> */}
