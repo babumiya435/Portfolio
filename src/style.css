@@ -16,6 +16,11 @@ html {
   color: var(--imp-text-color) !important;
 }
 
+.link {
+  color: darkblue;
+  text-decoration: none !important;
+}
+
 button:focus {
   box-shadow: none !important;
 }
