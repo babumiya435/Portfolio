@@ -19,6 +19,11 @@ html[data-theme="light"] {
   --text-strong: #1d1633;
   --bg-solid: #f6f3fb;
   --pill-bg: rgba(123, 44, 191, 0.08);
+
+  --anime-1: #3d5afe;
+  --anime-2: #7b2cbf;
+  --anime-3: #0e9f8a;
+  --anime-glow: rgba(123, 44, 191, 0.25);
 }
 
 html[data-theme="light"] body {

@@ -10,6 +10,12 @@
   --text-strong: #fff;
   --bg-solid: #0c0513;
   --pill-bg: rgba(0, 0, 0, 0.25);
+
+  /* Rotating border around the intro photo */
+  --anime-1: #ffffff;
+  --anime-2: #c770f0;
+  --anime-3: #2ee6c8;
+  --anime-glow: rgba(199, 112, 240, 0.35);
 }
 
 /* ---------- Hero ---------- */
@@ -471,4 +477,15 @@
 .home-content {
   position: relative;
   z-index: 2;
+}
+
+/* ---------- Intro photo: themed rotating border ---------- */
+.anime {
+  background: repeating-conic-gradient(from var(--a),
+      var(--anime-1) 0%,
+      var(--anime-2) 5%,
+      transparent 5%,
+      transparent 40%,
+      var(--anime-3) 50%);
+  box-shadow: 0 0 36px var(--anime-glow);
 }
