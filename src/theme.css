@@ -1,0 +1,138 @@
+/* Light theme. Dark is the default (the original look) and lives in style.css / modern.css.
+   Loaded last so these overrides win over the legacy !important rules. */
+
+html[data-theme="light"] {
+  --section-background-color: linear-gradient(to bottom left,
+      rgba(248, 245, 255, 0.96),
+      rgba(236, 228, 250, 0.98));
+  --image-gradient: linear-gradient(to bottom left,
+      rgba(250, 247, 255, 0.9),
+      rgba(236, 228, 250, 0.94));
+  --imp-text-color: #7b2cbf;
+
+  --accent: #7b2cbf;
+  --accent-2: #3d5afe;
+  --accent-3: #0e9f8a;
+  --glass-bg: rgba(255, 255, 255, 0.72);
+  --glass-border: rgba(123, 44, 191, 0.25);
+  --text-soft: rgba(29, 22, 51, 0.78);
+  --text-strong: #1d1633;
+  --bg-solid: #f6f3fb;
+  --pill-bg: rgba(123, 44, 191, 0.08);
+}
+
+html[data-theme="light"] body {
+  background-image: linear-gradient(to left, #f6f3fb, #ece6f7);
+}
+
+/* Preloader */
+html[data-theme="light"] #preloader {
+  background-color: #f6f3fb;
+}
+
+/* Navbar */
+html[data-theme="light"] .sticky {
+  background-color: rgba(255, 255, 255, 0.82) !important;
+  box-shadow: 0 10px 20px rgba(80, 40, 140, 0.08) !important;
+}
+
+@media (max-width: 767px) {
+  html[data-theme="light"] .navbar {
+    background-color: #f6f3fb !important;
+  }
+}
+
+html[data-theme="light"] .navbar-brand,
+html[data-theme="light"] .navbar-nav .nav-link {
+  color: var(--text-strong) !important;
+}
+
+html[data-theme="light"] .navbar-nav .nav-item.selected .nav-link {
+  color: #fff !important;
+}
+
+html[data-theme="light"] .navbar-toggler span {
+  background-color: var(--accent) !important;
+}
+
+/* Page text that the legacy CSS forces to white */
+html[data-theme="light"] .home-content,
+html[data-theme="light"] .home-about-description,
+html[data-theme="light"] .home-about-social,
+html[data-theme="light"] .project-section,
+html[data-theme="light"] .project-heading,
+html[data-theme="light"] .project-card-view,
+html[data-theme="light"] .blog-card-view,
+html[data-theme="light"] .blog-link,
+html[data-theme="light"] .about-section,
+html[data-theme="light"] .quote-card-view,
+html[data-theme="light"] .resume-section,
+html[data-theme="light"] .tech-learning-card-view,
+html[data-theme="light"] .tech-learning-heading,
+html[data-theme="light"] .content-details-section {
+  color: var(--text-strong) !important;
+}
+
+html[data-theme="light"] .project-card-view,
+html[data-theme="light"] .quote-card-view {
+  background-color: var(--glass-bg) !important;
+  border-color: var(--glass-border) !important;
+}
+
+html[data-theme="light"] .icon-colour {
+  color: var(--accent) !important;
+}
+
+html[data-theme="light"] .btn-primary,
+html[data-theme="light"] .btn-primary:hover {
+  color: #fff !important;
+}
+
+/* Footer */
+html[data-theme="light"] .footer {
+  background-color: #e4dbf5;
+}
+
+html[data-theme="light"] .footer h3,
+html[data-theme="light"] .footer-icons a {
+  color: var(--text-strong) !important;
+}
+
+/* Starfield dots are white; invert them so they stay visible on the light background */
+html[data-theme="light"] #tsparticles canvas {
+  filter: invert(1);
+  opacity: 0.35;
+}
+
+/* Theme toggle button */
+.theme-toggle {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 40px;
+  height: 40px;
+  margin: 0 6px;
+  padding: 0;
+  font-size: 1.15rem;
+  color: var(--text-strong);
+  border: 1px solid var(--glass-border);
+  border-radius: 50%;
+  background: var(--glass-bg);
+  cursor: pointer;
+  transition: transform 0.25s ease, border-color 0.25s ease;
+}
+
+.theme-toggle:hover {
+  transform: rotate(18deg) scale(1.08);
+  border-color: var(--accent);
+}
+
+/* White "we♥it" brand logo: invert to dark, hue-rotate keeps the heart red */
+html[data-theme="light"] .navbar-brand img.heart {
+  filter: invert(1) hue-rotate(180deg);
+}
+
+/* Subtitles with an inline `color: white` style in Projects / Tech Learning */
+html[data-theme="light"] p[style*="color: white"] {
+  color: var(--text-strong) !important;
+}

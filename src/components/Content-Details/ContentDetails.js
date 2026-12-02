@@ -13,7 +13,6 @@ function ContentDetails() {
   const location = useLocation();
   const dataFromParent = location.state?.dataFromParent || null;
   const { id } = useParams();
-  console.log(dataFromParent);
   const navigate = useNavigate();
   const navigateBack = () => {
     navigate("/tech-learning");

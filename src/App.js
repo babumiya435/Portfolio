@@ -5,6 +5,7 @@ import Home from "./components/Home/Home";
 import About from "./components/About/About";
 import Projects from "./components/Projects/Projects";
 import Footer from "./components/Footer";
+import Experience from "./components/Experience/Experience";
 import Resume from "./components/Resume/ResumeNew";
 import {
   BrowserRouter as Router,
@@ -15,6 +16,8 @@ import {
 import ScrollToTop from "./components/ScrollToTop";
 import "./style.css";
 import "./App.css";
+import "./modern.css";
+import "./theme.css";
 import "bootstrap/dist/css/bootstrap.min.css";
 import TechLearning from "./components/Tech-Learning/TechLearning";
 import ContentDetails from "./components/Content-Details/ContentDetails";
@@ -40,6 +43,7 @@ function App() {
         <Routes>
           <Route path="/home" element={<Home />} />
           <Route path="/console" element={<ConsolePanel />} />
+          <Route path="/experience" element={<Experience />} />
           <Route path="/projects" element={<Projects />} />
           <Route path="/about" element={<About />} />
           <Route path="/resume" element={<Resume />} />
