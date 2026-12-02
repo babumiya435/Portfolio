@@ -1,10 +1,8 @@
 import React, { useState } from 'react';
 import CodeViewer from "../helper-components/CodeViewer";
-import ChatGPTApp from "../helper-components/chatGPTIntegration"
 import { Container } from "react-bootstrap";
 import { FaPlus } from "react-icons/fa";
 import { FaMinus } from "react-icons/fa";
-import { FaEdit } from "react-icons/fa";
 
 const AccordionItem = ({ title, content, contentRelatedCode, contentSections }) => {
   const [isOpen, setIsOpen] = useState(false);

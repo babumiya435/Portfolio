@@ -1,23 +1,16 @@
 import React from "react";
 import Typewriter from "typewriter-effect";
+import { profile } from "../../data/profile";
 
 function Type() {
   return (
     <Typewriter
       options={{
-        strings: [
-          "UI Team Lead",
-          "Senior Software Developer",
-          "Angular Developer",
-          "ReactJS Developer",
-          "NextJS Developer",
-          "Javascript Developer",
-          "Full Stack Developer",
-        ],
+        strings: profile.roles,
         autoStart: true,
         loop: true,
-        delay: 0,
-        deleteSpeed: 0,
+        delay: 40,
+        deleteSpeed: 20,
       }}
     />
   );

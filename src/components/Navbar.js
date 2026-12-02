@@ -14,19 +14,12 @@ import {
   AiOutlineUser,
   AiFillHeart,
 } from "react-icons/ai";
-import { CgFileDocument } from "react-icons/cg";
 import myImg from "../Assets/svg/avatar.svg";
 import myHeart from "../Assets/svg/we-heart-it.svg";
 import { useLocation } from 'react-router-dom';
-import { IoDocumentAttachOutline } from "react-icons/io5";
-import { SiFuturelearn } from "react-icons/si";
-import { FaLaptopCode } from "react-icons/fa";
+import { FaLaptopCode, FaBriefcase, FaSun, FaMoon } from "react-icons/fa";
+import { useTheme } from "../theme/useTheme";
 import { GrDocumentDownload } from "react-icons/gr";
-import LikeCounter from "./likeCounter";
-import { PiHandHeartFill } from "react-icons/pi";
-import { TbHeartFilled } from "react-icons/tb";
-import { BsEnvelopePaperHeart } from "react-icons/bs";
-import { BsBalloonHeartFill } from "react-icons/bs";
 import ToolTip from "./Tooltip/Tooltip";
 import {
   AiFillGithub,
@@ -35,15 +28,11 @@ import {
 import { FaLinkedinIn } from "react-icons/fa";
 import { FaSquareThreads } from "react-icons/fa6";
 import { FaXTwitter } from "react-icons/fa6";
-import ThankyouFormPopup from "./Popups/Thankyou-form-popup"
-import { CgCloseO } from "react-icons/cg";
-import { VscCloseAll } from "react-icons/vsc";
-import { IoMdCloseCircle } from "react-icons/io";
 import { AiTwotoneCloseCircle } from "react-icons/ai";
-import { LuShieldClose } from "react-icons/lu";
 import { FaYoutube } from "react-icons/fa";
 
 function NavBar() {
+  const { theme, toggleTheme } = useTheme();
   const location = useLocation();
   const path = location.pathname.slice(1) ? location.pathname.slice(1) : "home";
   const [expand, updateExpanded] = useState(false);
@@ -54,7 +43,7 @@ function NavBar() {
   const [formData, setFormData] = useState({
     name: '',
   });
-  const [toolTipOne, setToolTipOne] = useState({
+  const [toolTipOne] = useState({
     default: true,
     text: "Hello, I hope you find me likable 🙋‍♂️",
     users: null
@@ -69,7 +58,7 @@ function NavBar() {
       }
     ]
   });
-  const [users, setUsers] = useState([]);
+  const [, setUsers] = useState([]);
   const [liked, setLiked] = useState(localStorage.getItem('liked'));
   const [likedPerson, setlikedPerson] = useState(localStorage.getItem('likedPerson'));
   const [likesCounter, setlikesCounter] = useState(0);
@@ -88,7 +77,6 @@ function NavBar() {
   const fetchUserData = () => {
     axios.get('https://portfolio-be-neon.vercel.app/users')
       .then(response => {
-        console.log("GET call data", response?.data);
         setUsers(response?.data);
         setlikesCounter(response?.data?.length)
         toolTipTwo.users = response?.data;
@@ -110,12 +98,12 @@ function NavBar() {
     //     console.error('Error fetching users:', error);
     //   });
     fetchUserData();
+  // eslint-disable-next-line react-hooks/exhaustive-deps
   }, []); // Empty dependency array ensures the effect runs only once
 
   useEffect(() => {
     function handleClickOutside(event) {
       if (popupRef.current && !popupRef.current.contains(event.target)) {
-        console.log('Clicked outside of the popup');
         // Close or hide the popup here
         isOpen && closePopup();
         isThankOpen && isThankClose();
@@ -170,15 +158,13 @@ function NavBar() {
     // console.log('Submitted values:', formData);
     // localStorage.setItem('liked', true);
     try {
-      const response = await axios.post('https://portfolio-be-neon.vercel.app/users', { ...formData, date: new Date() });
-      console.log(response.data);
+      await axios.post('https://portfolio-be-neon.vercel.app/users', { ...formData, date: new Date() });
       localStorage.setItem('liked', true);
       localStorage.setItem('likedPerson', formData?.name);
       setLiked(true);
       setlikedPerson(formData?.name);
       setIsThankOpen(true);
       fetchUserData();
-      console.log('POST call data', formData);
     } catch (error) {
       console.error('Error:', error);
     }
@@ -369,6 +355,17 @@ import { BsBalloonHeartFill } from "react-icons/bs"; */}
               </Nav.Link>
             </Nav.Item>
 
+            <Nav.Item className={`nav-item ${selectedItem === 'experience' ? 'selected' : ''}`}
+              onClick={() => handleItemClick('experience')}>
+              <Nav.Link
+                as={Link}
+                to="/experience"
+                onClick={() => updateExpanded(false)}
+              >
+                <FaBriefcase style={{ marginBottom: "2px" }} /> Experience
+              </Nav.Link>
+            </Nav.Item>
+
             <Nav.Item className={`nav-item ${selectedItem === 'projects' ? 'selected' : ''}`}
               onClick={() => handleItemClick('projects')}>
               <Nav.Link
@@ -413,6 +410,17 @@ import { BsBalloonHeartFill } from "react-icons/bs"; */}
               >
                 <ImBlog style={{ marginBottom: "2px" }} /> Blogs
               </Nav.Link>
+            </Nav.Item>
+            <Nav.Item className="d-flex align-items-center">
+              <button
+                type="button"
+                className="theme-toggle"
+                onClick={toggleTheme}
+                aria-label={`Switch to ${theme === "dark" ? "light" : "dark"} theme`}
+                title={`Switch to ${theme === "dark" ? "light" : "dark"} theme`}
+              >
+                {theme === "dark" ? <FaSun /> : <FaMoon />}
+              </button>
             </Nav.Item>
             <Nav.Item className="fork-btn">
               <Button

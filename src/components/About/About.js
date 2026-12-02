@@ -6,7 +6,7 @@ import Techstack from "./Techstack";
 import Aboutcard from "./AboutCard";
 import laptopImg from "../../Assets/about.png";
 import Toolstack from "./Toolstack";
-import Tilt from "react-parallax-tilt";
+import Skillset from "./Skillset";
 
 function About() {
   return (
@@ -42,27 +42,17 @@ function About() {
         <Techstack />
 
         <h1 className="project-heading">
+          Technical <strong className="purple">Skills</strong>
+        </h1>
+        <Skillset />
+
+        <h1 className="project-heading">
           <strong className="purple">Tools</strong> I use
         </h1>
         <Toolstack />
 
         <Github />
 
-        <Row style={{ justifyContent: "center", padding: "10px" }}>
-          <h1 className="project-heading">
-            My <strong className="purple">GitHub</strong> Data
-          </h1>
-          <Col md={6} className="gitHubData">
-            <Tilt>
-              <img src="https://github-readme-stats.anuraghazra1.vercel.app/api?username=babumiya435&show_icons=true" height={500} width={500} className="img-fluid my-pic-mt" />
-            </Tilt>
-          </Col>
-          <Col md={6} className="gitHubData">
-            <Tilt >
-              <img src="https://github-readme-streak-stats.herokuapp.com/?user=babumiya435&" height={500} width={500} className="img-fluid my-pic-mt" alt="babumiya" />
-            </Tilt>
-          </Col>
-        </Row>
       </Container>
     </Container>
   );

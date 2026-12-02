@@ -2,6 +2,9 @@
   "name": "portfolio",
   "version": "0.1.0",
   "private": true,
+  "engines": {
+    "node": "24.x"
+  },
   "dependencies": {
     "@react-pdf/renderer": "^2.2.0",
     "@testing-library/jest-dom": "^5.16.2",
@@ -20,6 +23,7 @@
     "react-scripts": "5.0.0",
     "react-syntax-highlighter": "^15.5.0",
     "react-tsparticles": "^1.42.2",
+    "tsparticles": "^1.43.1",
     "typewriter-effect": "^2.18.2",
     "web-vitals": "^2.1.4"
   },
@@ -46,5 +50,8 @@
       "last 1 firefox version",
       "last 1 safari version"
     ]
+  },
+  "overrides": {
+    "memfs": "3.5.3"
   }
 }

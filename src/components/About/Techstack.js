@@ -1,68 +1,40 @@
 import React from "react";
 import { Col, Row } from "react-bootstrap";
-import { CgCPlusPlus } from "react-icons/cg";
 import {
-  DiJavascript1,
-  DiReact,
-  DiNodejs,
-  DiMongodb,
-  DiPython,
-  DiGit,
-  DiJava,
-  DiAngularSimple
-} from "react-icons/di";
-import {
-  SiRedis,
-  SiFirebase,
-  SiNextdotjs,
-  SiSolidity,
-  SiPostgresql,
+  SiAngular,
+  SiReact,
+  SiTypescript,
+  SiJavascript,
+  SiNodedotjs,
+  SiGraphql,
+  SiRust,
+  SiDocker,
+  SiKubernetes,
+  SiAmazonaws,
 } from "react-icons/si";
-import { TbBrandGolang,
-  TbBrandTypescript } from "react-icons/tb";
+
+const icons = [
+  [SiAngular, "Angular"],
+  [SiReact, "React"],
+  [SiTypescript, "TypeScript"],
+  [SiJavascript, "JavaScript"],
+  [SiNodedotjs, "Node.js"],
+  [SiGraphql, "GraphQL"],
+  [SiRust, "Rust"],
+  [SiDocker, "Docker"],
+  [SiKubernetes, "Kubernetes"],
+  [SiAmazonaws, "AWS"],
+];
 
 function Techstack() {
   return (
     <Row style={{ justifyContent: "center", paddingBottom: "50px" }}>
-      <Col xs={4} md={2} className="tech-icons">
-        <DiAngularSimple />
-      </Col>
-      <Col xs={4} md={2} className="tech-icons">
-        <DiJavascript1 />
-      </Col>
-      <Col xs={4} md={2} className="tech-icons">
-        <TbBrandTypescript />
-      </Col>
-      <Col xs={4} md={2} className="tech-icons">
-        <DiNodejs />
-      </Col>
-      <Col xs={4} md={2} className="tech-icons">
-        <DiReact />
-      </Col>
-      {/* <Col xs={4} md={2} className="tech-icons">
-        <DiMongodb />
-      </Col> */}
-      <Col xs={4} md={2} className="tech-icons">
-        <SiNextdotjs />
-      </Col>
-      <Col xs={4} md={2} className="tech-icons">
-        <DiGit />
-      </Col>
-      <Col xs={4} md={2} className="tech-icons">
-        <SiFirebase />
-      </Col>
-      {/* <Col xs={4} md={2} className="tech-icons">
-        <SiRedis />
-      </Col> */}
-      <Col xs={4} md={2} className="tech-icons">
-        <SiPostgresql />
-      </Col>
-      <Col xs={4} md={2} className="tech-icons">
-        <DiPython />
-      </Col>
-      {/* <Col xs={4} md={2} className="tech-icons">
-        <DiJava />
-      </Col> */}
+      {icons.map(([Icon, label]) => (
+        <Col xs={4} md={2} className="tech-icons" key={label} title={label}>
+          <Icon />
+          <span className="tech-label">{label}</span>
+        </Col>
+      ))}
     </Row>
   );
 }

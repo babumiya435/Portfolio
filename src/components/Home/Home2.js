@@ -21,46 +21,31 @@ function Home2() {
               LET ME <span className="purple"> INTRODUCE </span> MYSELF
             </h1>
             <p className="home-about-body">
-              I fell in love with programming in my college days and now I am a Senior Software Engineer | UI Team Lead……😊
-              <br />
-              <br />I am fluent in classics like
-              <i>
-                <b className="purple"> Javascript and Typescript. </b>
-              </i>
+              I'm a <b className="purple">Technical Lead / Staff Software Engineer</b> with{" "}
+              <b className="purple">11.5 years</b> of experience building and modernizing
+              enterprise-scale applications across{" "}
+              <b className="purple">Telecom, Healthcare and Banking</b>.
               <br />
               <br />
-              My field of Interest's are building new &nbsp;
-              <i>
-                <b className="purple">Web Applications and Products </b> in domains like{" "}
-                <b className="purple">
-                  Banking | E-commerce | Insurance | Telecom | Automation | Creating Process Improvements in Projects.
-                </b>
-              </i>
+              Today I drive frontend platform architecture at <b className="purple">ModMed</b>,
+              moving a healthcare EHR platform used by{" "}
+              <b className="purple">90,000+ providers and 2.5M+ patients</b> toward
+              Angular microfrontends (Module Federation) and GraphQL Federation
+              microservices.
               <br />
               <br />
-              I constantly apply my knowledge and passion for developing products
-              with latest technologies: <b className="purple">Node.js,</b>
-              <i>
-                <b className="purple">
-                  {" "}
-                  Modern Javascript Library and Frameworks
-                </b>
-              </i>
-              &nbsp;like&nbsp;
-              <i>
-                <b className="purple">Angular, React.js and Next.js.</b> and learning new <b className="purple">Technical Skills.</b>
-              </i>
+              My toolkit: <b className="purple">Angular, React, TypeScript, Node.js, GraphQL Federation, Hive Gateway</b>{" "}
+              — plus an <b className="purple">Anthropic Certified Engineer</b> approach to
+              AI-assisted engineering that improves productivity and code quality.
               <br />
               <br />
-              Some Product Ideas in My Bucket Currently:<br />
-              <i>
-                <b className="purple">Tech Blogs, Health Jarvis, Improve Me and Digital Resume.</b>
-              </i>
+              I care about architecture decisions that last, shared platform capabilities,
+              mentoring engineers, and shipping reliable software.
             </p>
           </Col>
           <Col md={4} className="myAvtar">
-            <Tilt className="anime">
-              <img src={myImg} height={300} width={300} className="img-fluid my-pic-mt" alt="avatar" />
+            <Tilt>
+              <img src={myImg} height={300} width={300} className="img-fluid my-pic-mt home-photo" alt="avatar" />
             </Tilt>
           </Col>
         </Row>

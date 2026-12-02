@@ -1,12 +1,20 @@
 import React from "react";
 import Particles from "react-tsparticles";
+import { useTheme } from "../theme/useTheme";
 
+// The dots background is dark-theme only; the light theme has a clean background.
 function Particle() {
+  const { theme } = useTheme();
+  if (theme === "light") return null;
+
   return (
     <Particles
       id="tsparticles"
       params={{
         particles: {
+          color: {
+            value: "#ffffff",
+          },
           number: {
             value: 160,
             density: {
@@ -23,13 +31,14 @@ function Particle() {
             speed: 0.05,
           },
           size: {
-            value: 1,
+            value: 1.6,
           },
           opacity: {
+            value: 0.8,
             anim: {
               enable: true,
               speed: 1,
-              opacity_min: 0.05,
+              opacity_min: 0.15,
             },
           },
         },
