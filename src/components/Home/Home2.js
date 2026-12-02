@@ -44,8 +44,8 @@ function Home2() {
             </p>
           </Col>
           <Col md={4} className="myAvtar">
-            <Tilt className="anime">
-              <img src={myImg} height={300} width={300} className="img-fluid my-pic-mt" alt="avatar" />
+            <Tilt>
+              <img src={myImg} height={300} width={300} className="img-fluid my-pic-mt home-photo" alt="avatar" />
             </Tilt>
           </Col>
         </Row>
