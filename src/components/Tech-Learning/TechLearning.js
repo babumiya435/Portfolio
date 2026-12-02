@@ -2,7 +2,6 @@ import React, { useEffect, useState } from 'react';
 import { Container, Row, Col } from "react-bootstrap";
 import ProjectCard from "../Projects/ProjectCards";
 import data from "../../Assets/AppData/RawData.json";
-import axios from 'axios';
 import Particle from "../Particle";
 
 const TechLearning = () => {

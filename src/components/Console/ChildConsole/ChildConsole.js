@@ -15,7 +15,7 @@ const ChildConsole = (props) => {
                     <Card.Body>
                         <blockquote className="blockquote mb-0">
                             <div id="props.code">
-                            <iframe className="iFrame" src={props.code}></iframe>
+                            <iframe className="iFrame" title="Console output" src={props.code}></iframe>
                             </div>
                         </blockquote>
                     </Card.Body>

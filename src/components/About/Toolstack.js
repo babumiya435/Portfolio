@@ -9,7 +9,6 @@ import {
   SiGit,
   SiNotepadplusplus,
   SiNpm,
-  SiVsco,
   SiAtom,
 } from "react-icons/si";
 
