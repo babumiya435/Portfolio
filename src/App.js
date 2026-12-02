@@ -18,6 +18,7 @@ import "./style.css";
 import "./App.css";
 import "./modern.css";
 import "./theme.css";
+import { ThemeProvider } from "./theme/useTheme";
 import "bootstrap/dist/css/bootstrap.min.css";
 import TechLearning from "./components/Tech-Learning/TechLearning";
 import ContentDetails from "./components/Content-Details/ContentDetails";
@@ -35,6 +36,7 @@ function App() {
   }, []);
 
   return (
+    <ThemeProvider>
     <Router>
       <Preloader load={load} />
       <div className="App" id={load ? "no-scroll" : "scroll"}>
@@ -54,6 +56,7 @@ function App() {
         <Footer />
       </div>
     </Router>
+    </ThemeProvider>
   );
 }
 

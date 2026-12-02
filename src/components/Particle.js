@@ -1,12 +1,21 @@
 import React from "react";
 import Particles from "react-tsparticles";
+import { useTheme } from "../theme/useTheme";
+
+// Particles use the opposite colour to the theme so they stay visible against the background.
+const PARTICLE_COLOR = { dark: "#ffffff", light: "#1d1633" };
 
 function Particle() {
+  const { theme } = useTheme();
   return (
     <Particles
+      key={theme}
       id="tsparticles"
       params={{
         particles: {
+          color: {
+            value: PARTICLE_COLOR[theme],
+          },
           number: {
             value: 160,
             density: {
@@ -23,13 +32,14 @@ function Particle() {
             speed: 0.05,
           },
           size: {
-            value: 1,
+            value: 1.6,
           },
           opacity: {
+            value: 0.8,
             anim: {
               enable: true,
               speed: 1,
-              opacity_min: 0.05,
+              opacity_min: 0.15,
             },
           },
         },
