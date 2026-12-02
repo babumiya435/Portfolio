@@ -2,19 +2,18 @@ import React from "react";
 import Particles from "react-tsparticles";
 import { useTheme } from "../theme/useTheme";
 
-// Particles use the opposite colour to the theme so they stay visible against the background.
-const PARTICLE_COLOR = { dark: "#ffffff", light: "#1d1633" };
-
+// The dots background is dark-theme only; the light theme has a clean background.
 function Particle() {
   const { theme } = useTheme();
+  if (theme === "light") return null;
+
   return (
     <Particles
-      key={theme}
       id="tsparticles"
       params={{
         particles: {
           color: {
-            value: PARTICLE_COLOR[theme],
+            value: "#ffffff",
           },
           number: {
             value: 160,
