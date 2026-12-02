@@ -479,3 +479,12 @@
   border-radius: 14px;
   box-shadow: 0 12px 32px var(--photo-shadow);
 }
+
+/* ---------- Quote on About page: follow the theme instead of fixed yellow/ivory ---------- */
+.blockquote-text {
+  color: var(--accent) !important;
+}
+
+.blockquote-footer {
+  color: var(--text-soft) !important;
+}
