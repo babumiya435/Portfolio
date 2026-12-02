@@ -170,7 +170,7 @@ function NavBar() {
     // console.log('Submitted values:', formData);
     // localStorage.setItem('liked', true);
     try {
-      const response = await axios.post('https://portfolio-be-neon.vercel.app/users', { ...formData, date: new Date() });
+      await axios.post('https://portfolio-be-neon.vercel.app/users', { ...formData, date: new Date() });
       localStorage.setItem('liked', true);
       localStorage.setItem('likedPerson', formData?.name);
       setLiked(true);
